@@ -1,0 +1,3602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SASReport xmlns="http://www.sas.com/sasreportmodel/bird-4.55.0" label="English - Executive KPIs Dashboard" features="promptModelV2" implicitInteractions="reportPrompt sectionPrompt sectionLink" createdLocale="en" createdVersion="4.55.0" dateCreated="2025-10-28T07:40:22Z" dateModified="2026-02-07T13:20:51Z" createdApplication="SAS Visual Analytics 2020" lastModifiedApplication="SAS Visual Analytics 2020" nextUniqueNameIndex="11302">
+	<Results>
+		<Result ref="dd10999" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T10:37:12.058Z">
+			<Variables>
+				<StringVariable label="sentiment" ref="bi11015" varname="bi11015" column="c0"/>
+				<NumericVariable format="BEST12." usage="quantitative" definedAggregation="sum" label="frequency" ref="bi11017" varname="bi11017" column="c1"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="2" colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi11017" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="35" contentKey="JK72EI5R55YPBKYWNDGPQ3SLN5VJDPDA" size="270" format="CSV" rowCount="35" grandTotal="false" dataLayout="minimal"><![CDATA[2,50.0
+9,49.0
+34,48.0
+21,47.0
+10,46.0
+27,45.0
+16,44.0
+3,43.0
+17,42.0
+5,41.0
+26,40.0
+30,39.0
+22,38.0
+32,37.0
+12,36.0
+8,35.0
+29,34.0
+14,33.0
+1,32.0
+20,31.0
+0,30.0
+6,29.0
+23,28.0
+28,27.0
+11,26.0
+19,25.0
+25,24.0
+18,23.0
+33,22.0
+31,21.0
+13,20.0
+7,19.0
+24,18.0
+4,17.0
+15,16.0
+]]></Data>
+			<StringTable contentKey="FFDP5VLV5MJ2TF6LMVJCAHZEWLY5TDZM" size="753" format="CSV" rowCount="35"><![CDATA["24-hour dining"
+"Accessible services"
+"Clean and modern"
+"Comfortable lounges"
+"Comfortable seating"
+"Convenient metro access"
+"Decent Wi-Fi speed"
+"Easy connections"
+"Efficient luggage handling"
+"Efficient operations"
+"Extensive duty-free"
+"Fast check-in"
+"Good restroom cleanliness"
+"Good shopping variety"
+"Good signage"
+"Good transit hotel"
+"Good Wi-Fi"
+"Great food variety"
+"Helpful staff"
+"High cleanliness standards"
+"Impressive architecture"
+"Intuitive navigation"
+"Luxury shopping"
+"Manageable layovers"
+"Modern design"
+"Pleasant ambience"
+"Professional staff"
+"Quick immigration"
+"Relaxing lounges"
+"Smooth security process"
+"Spacious terminals"
+"Strong Wi-Fi coverage"
+"Well-connected transport"
+"Wide food options"
+"World-class facilities"
+]]></StringTable>
+		</Result>
+		<Result ref="dd10002" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="average" label="Target Value" ref="bi10664" varname="bi10664" column="c0"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="double" colname="c0" encoding="text"/>
+			</Columns>
+			<Data isIndexed="false" availableRowCount="1" contentKey="MTJAGVH4B6A2BFCRDAI3OCRBJABT3RCV" size="18" format="CSV" rowCount="1" grandTotal="false" dataLayout="minimal"><![CDATA[85.89445273631844
+]]></Data>
+		</Result>
+		<Result ref="dd10003" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" supportsExportDetail="false" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Data isIndexed="false" availableRowCount="1" contentKey="KQXXAOMDJL2KXJO24WLZVHKTTOTGZGZP" size="411" format="JSONX" rowCount="1" grandTotal="false" dataLayout="minimal"><![CDATA[{
+  "version" : "1",
+  "resultName" : "dd10003",
+  "rowCount" : 1,
+  "availableRowCount" : 1,
+  "data" : [ [ 85.89445273631844 ] ],
+  "columns" : [ {
+    "name" : "bi10664",
+    "label" : "Target Value",
+    "type" : "number",
+    "usage" : "quantitative",
+    "aggregation" : "average",
+    "format" : {
+      "name" : "F",
+      "width" : 15,
+      "precision" : 0,
+      "formatString" : "F15."
+    }
+  } ]
+}]]></Data>
+		</Result>
+		<Result ref="dd3031" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<StringVariable label="Department" ref="bi3034" varname="bi3034" column="c0"/>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi3035" varname="bi3035" column="c1"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="sum" label="القيمة الفعلية" ref="bi3036" varname="bi3036" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="date" colname="c1" encoding="text"/>
+				<NumericColumn dataType="double" colname="c2" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedSortItem variable="bi3034" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="24" contentKey="IGKXLVHY7GEIKMRHU7IHDZ7FVQXONZ5P" size="333" format="CSV" rowCount="24" grandTotal="false" dataLayout="minimal"><![CDATA[0,182.0,92.0
+0,274.0,128.0
+0,244.0,168.0
+0,335.0,60.0
+0,213.0,140.0
+0,305.0,96.0
+1,182.0,234.0
+1,335.0,203.0
+1,305.0,209.0
+1,274.0,184.0
+1,244.0,197.0
+1,213.0,216.0
+2,244.0,112.0
+2,182.0,216.0
+2,213.0,128.0
+2,335.0,136.0
+2,305.0,164.0
+2,274.0,220.0
+3,244.0,208.0
+3,335.0,164.0
+3,274.0,144.0
+3,213.0,164.0
+3,305.0,176.0
+3,182.0,244.0
+]]></Data>
+			<StringTable contentKey="E7JN72O3LZRTLPDVGVPVHFXSJN26BVRK" size="173" format="CSV" rowCount="4"><![CDATA["إدارة الضبط الحدودي"
+"بطلب من نائب مساعد المدير العام"
+"مركز إيواء المخالفين"
+"مركز فحص الوثائق"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2556" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="average" label="Target Value" ref="bi2558" varname="bi2558" column="c0"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="double" colname="c0" encoding="text"/>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi2558" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="false" availableRowCount="1" contentKey="3SFG7WJDCJTAG6KYYQUDNLRSTX67LUOQ" size="4" format="CSV" rowCount="1" grandTotal="false" dataLayout="minimal"><![CDATA[7.5
+]]></Data>
+		</Result>
+		<Result ref="dd3028" type="relational" status="success" dataLevel="baseline" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi3025" varname="bi3025" column="c0"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="date" colname="c0" encoding="text"/>
+			</Columns>
+			<DefinedSortItems>
+				<DefinedSortItem variable="bi3025" sortDirection="ascending"/>
+			</DefinedSortItems>
+			<Data isIndexed="false" availableRowCount="6" contentKey="EDBJLAZS7AMOVKIV76M7Z4TXIEOPJJK2" size="36" format="CSV" rowCount="6" grandTotal="false" dataLayout="minimal"><![CDATA[182.0
+213.0
+244.0
+274.0
+305.0
+335.0
+]]></Data>
+		</Result>
+		<Result ref="dd2454" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<StringVariable label="KPI" ref="bi2456" varname="bi2456" column="c0"/>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi11289" varname="bi11289" column="c1"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="sum" label="القيمة الفعلية" ref="bi4362" varname="bi4362" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="date" colname="c1" encoding="text"/>
+				<NumericAggregations colname="c2" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi4362" sortDirection="descending"/>
+				<DefinedSortItem variable="bi2456" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="18" contentKey="ZSJKRLIRGUI7WVVXGE5GPRRTTN5JR5TS" size="265" format="CSV" rowCount="18" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[1,274.0,183.12
+1,335.0,179.0
+1,244.0,170.0
+1,305.0,162.5
+1,213.0,154.0
+1,182.0,122.0
+2,213.0,30.0
+2,305.0,29.5
+2,244.0,21.0
+0,213.0,16.0
+2,182.0,13.779999999999994
+2,335.0,12.0
+0,274.0,9.5
+0,335.0,9.0
+0,244.0,9.0
+0,182.0,8.32
+0,305.0,8.0
+2,274.0,7.3799999999999955
+]]></Data>
+			<StringTable contentKey="2LZDMDLRKXYXPRPH4XWSUNTJSKCDTQP4" size="282" format="CSV" rowCount="3"><![CDATA["نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة"
+"نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق"
+"نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2465" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<StringVariable label="KPI" ref="bi2467" varname="bi2467" column="c0"/>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi11290" varname="bi11290" column="c1"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="sum" label="القيمة الفعلية" ref="bi4361" varname="bi4361" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="date" colname="c1" encoding="text"/>
+				<NumericAggregations colname="c2" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi4361" sortDirection="descending"/>
+				<DefinedSortItem variable="bi2467" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="18" contentKey="TMXYKP7RO7C6IG232HW4N4RSRXYMPDYY" size="326" format="CSV" rowCount="18" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[1,274.0,268.12
+1,335.0,265.09000000000003
+1,244.0,252.0
+1,305.0,234.7
+1,213.0,226.0
+1,182.0,216.0
+2,213.0,57.0
+2,305.0,45.989999999999995
+2,244.0,35.0
+2,335.0,22.560000000000002
+0,305.0,19.310000000000002
+2,182.0,17.779999999999994
+2,274.0,17.379999999999995
+0,213.0,17.0
+0,274.0,14.5
+0,244.0,13.0
+0,335.0,12.35
+0,182.0,10.32
+]]></Data>
+			<StringTable contentKey="2LZDMDLRKXYXPRPH4XWSUNTJSKCDTQP4" size="282" format="CSV" rowCount="3"><![CDATA["نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة"
+"نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق"
+"نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2476" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<StringVariable label="KPI" ref="bi2478" varname="bi2478" column="c0"/>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi11291" varname="bi11291" column="c1"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="sum" label="القيمة الفعلية" ref="bi4360" varname="bi4360" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="date" colname="c1" encoding="text"/>
+				<NumericAggregations colname="c2" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi4360" sortDirection="descending"/>
+				<DefinedSortItem variable="bi2478" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="18" contentKey="HCEUPZ4ON2ZN7AEIGBJI2A6H3WLWAWAA" size="257" format="CSV" rowCount="18" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[1,335.0,94.0
+1,274.0,87.12
+1,244.0,80.0
+1,305.0,77.5
+1,213.0,70.0
+1,182.0,32.0
+2,213.0,20.0
+2,305.0,19.5
+2,244.0,13.0
+0,213.0,10.0
+2,182.0,7.779999999999994
+0,274.0,7.5
+0,244.0,7.0
+2,274.0,5.3799999999999955
+0,182.0,4.32
+0,335.0,3.0
+0,305.0,3.0
+2,335.0,3.0
+]]></Data>
+			<StringTable contentKey="2LZDMDLRKXYXPRPH4XWSUNTJSKCDTQP4" size="282" format="CSV" rowCount="3"><![CDATA["نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة"
+"نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق"
+"نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2521" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi11292" varname="bi11292" column="c0"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="average" label="Target Value" ref="bi2523" varname="bi2523" column="c1"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="date" colname="c0" encoding="text"/>
+				<NumericAggregations colname="c1" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+					<DataColumn dataType="double" aggregation="count"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi2523" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="false" availableRowCount="6" contentKey="56OM4LPFEGDDNIWUTHFTDNAAZ6GQCMQ2" size="120" format="CSV" rowCount="6" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[213.0,33.55,3.0
+244.0,32.5,3.0
+274.0,31.45,3.0
+305.0,30.4,3.0
+335.0,29.349999999999998,3.0
+182.0,34.599999999999994,3.0
+]]></Data>
+		</Result>
+		<Result ref="dd2596" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi11293" varname="bi11293" column="c0"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="average" label="Target Value" ref="bi2598" varname="bi2598" column="c1"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="date" colname="c0" encoding="text"/>
+				<NumericAggregations colname="c1" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+					<DataColumn dataType="double" aggregation="count"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi2598" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="false" availableRowCount="6" contentKey="AIDFD4GP7YDS6VWHUQJNAXB2NMPUU2ZT" size="108" format="CSV" rowCount="6" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[213.0,21.49,2.0
+244.0,20.58,2.0
+274.0,19.67,2.0
+305.0,18.759999999999998,2.0
+335.0,17.85,2.0
+182.0,22.4,2.0
+]]></Data>
+		</Result>
+		<Result ref="dd2934" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<StringVariable label="Department" ref="bi2936" varname="bi2936" column="c0"/>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi11294" varname="bi11294" column="c1"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="average" label="Actual Value (1)" ref="bi2937" varname="bi2937" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="date" colname="c1" encoding="text"/>
+				<NumericAggregations colname="c2" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+					<DataColumn dataType="double" aggregation="count"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi2937" sortDirection="descending"/>
+				<DefinedSortItem variable="bi2936" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="18" contentKey="XLANQFRBFIMAMLVYLZBUAGFVGFB4FW7T" size="306" format="CSV" rowCount="18" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[0,305.0,46.0,2.0
+0,182.0,56.0,2.0
+0,335.0,57.0,2.0
+0,244.0,58.0,2.0
+0,213.0,63.0,2.0
+0,274.0,56.0,2.0
+1,182.0,56.0,2.0
+1,335.0,42.0,2.0
+1,305.0,38.0,2.0
+1,274.0,46.0,2.0
+1,244.0,43.0,2.0
+1,213.0,47.0,2.0
+2,244.0,64.0,2.0
+2,213.0,70.0,2.0
+2,182.0,66.0,2.0
+2,335.0,61.0,2.0
+2,305.0,55.0,2.0
+2,274.0,58.0,2.0
+]]></Data>
+			<StringTable contentKey="4IPDJ6KRMJEL7LBHP2NLQUZO5RMZPHWP" size="174" format="CSV" rowCount="3"><![CDATA["إدارة جوازات المنافذ البرية"
+"إدارة جوازات موانئ الحمرية والشندغة"
+"إدارة جوازات ميناء جبل علي"
+]]></StringTable>
+		</Result>
+		<Result ref="dd3117" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="MONTH7" usage="rollup" label="Period" ref="bi11295" varname="ru0" column="c0"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="sum" label="القيمة الفعلية" ref="bi3186" varname="bi3186" column="c1"/>
+			</Variables>
+			<Columns>
+				<NumericColumn colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+			</Columns>
+			<Data isIndexed="false" availableRowCount="6" contentKey="TDPBYBF3MWOQE6M3DUNSZ2VOWCIT45GB" size="72" format="CSV" rowCount="6" grandTotal="false" dataLayout="rollup"><![CDATA[182.0,88.55
+213.0,88.42
+244.0,90.29
+274.0,90.17
+305.0,90.51
+335.0,90.36
+]]></Data>
+		</Result>
+		<Result ref="dd3141" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="MONTH7" usage="rollup" label="Period" ref="bi11296" varname="ru0" column="c0"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="sum" label="القيمة الفعلية" ref="bi3184" varname="bi3184" column="c1"/>
+			</Variables>
+			<Columns>
+				<NumericColumn colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+			</Columns>
+			<Data isIndexed="false" availableRowCount="6" contentKey="ZV5BUVZAIXMCWC6WEVPNVCPU3S7VWBX4" size="70" format="CSV" rowCount="6" grandTotal="false" dataLayout="rollup"><![CDATA[182.0,94.4
+213.0,95.31
+244.0,95.81
+274.0,96.71
+305.0,96.6
+335.0,95.94
+]]></Data>
+		</Result>
+		<Result ref="dd3155" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="MONTH7" usage="rollup" label="Period" ref="bi11297" varname="ru0" column="c0"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="sum" label="القيمة الفعلية" ref="bi3183" varname="bi3183" column="c1"/>
+			</Variables>
+			<Columns>
+				<NumericColumn colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+			</Columns>
+			<Data isIndexed="false" availableRowCount="6" contentKey="ESOHTKHFV7JVYRBR5TYEG3PNZO5B46TM" size="72" format="CSV" rowCount="6" grandTotal="false" dataLayout="rollup"><![CDATA[182.0,98.19
+213.0,97.71
+244.0,97.95
+274.0,98.97
+305.0,98.53
+335.0,98.38
+]]></Data>
+		</Result>
+		<Result ref="dd3169" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" supportsExportDetail="true" supportsCustomQuery="false" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="MONTH7" usage="rollup" label="Period" ref="bi11298" varname="ru0" column="c0"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="sum" label="القيمة الفعلية" ref="bi3185" varname="bi3185" column="c1"/>
+			</Variables>
+			<Columns>
+				<NumericColumn colname="c0" encoding="text"/>
+				<NumericColumn dataType="double" colname="c1" encoding="text"/>
+			</Columns>
+			<Data isIndexed="false" availableRowCount="6" contentKey="T6BDH5E3F5DT5QZ4KYYR6Q7TGS5OO272" size="72" format="CSV" rowCount="6" grandTotal="false" dataLayout="rollup"><![CDATA[182.0,94.09
+213.0,94.65
+244.0,95.87
+274.0,96.19
+305.0,96.36
+335.0,96.53
+]]></Data>
+		</Result>
+		<Result ref="dd3201" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi11299" varname="bi11299" column="c0"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="average" label="Actual Value (1)" ref="bi3203" varname="bi3203" column="c1"/>
+			</Variables>
+			<Columns>
+				<NumericColumn dataType="date" colname="c0" encoding="text"/>
+				<NumericAggregations colname="c1" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+					<DataColumn dataType="double" aggregation="count"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi3203" sortDirection="descending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="false" availableRowCount="6" contentKey="UZORSFTPN4U5LFT4MWUH37SRVFWIA6GK" size="96" format="CSV" rowCount="6" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[213.0,88.55,1.0
+244.0,89.94,1.0
+274.0,89.57,1.0
+305.0,90.22,1.0
+335.0,91.03,1.0
+182.0,87.98,1.0
+]]></Data>
+		</Result>
+		<Result ref="dd3045" type="flattenedMultidimensional" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<OlapVariables>
+				<Hierarchy depth="2" label="Department - KPI" varname="bi3048" ref="bi3048">
+					<Level column="c0" uniqueLevelName="bi768" label="Department"/>
+					<Level column="c1" uniqueLevelName="bi695" label="KPI"/>
+				</Hierarchy>
+				<Hierarchy depth="1" label="Period" varname="bi11300" ref="bi11300">
+					<Level column="c2" uniqueLevelName="bi11300" label="Period" format="MONTH7"/>
+				</Hierarchy>
+				<Measure column="c3" format="F15." definedAggregation="sum" usage="quantitative" label="القيمة الفعلية" varname="bi3049" ref="bi3049"/>
+			</OlapVariables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<StringColumn maxLength="1" colname="c1" encoding="text"/>
+				<NumericColumn dataType="date" colname="c2" encoding="text"/>
+				<NumericAggregations colname="c3" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi3049" sortDirection="descending"/>
+				<DefinedSortItem variable="bi3048" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="66" contentKey="TV3MTNUQ33LYUGURR6ZBSG2AGIUORQG3" size="1056" format="CSV" rowCount="66" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[6,3,182.0,466.0
+1,3,335.0,465.0
+1,3,244.0,442.0
+6,3,213.0,442.0
+1,3,213.0,438.0
+6,3,335.0,437.0
+1,3,305.0,431.0
+6,3,244.0,420.0
+1,3,182.0,418.0
+1,3,274.0,408.0
+6,3,305.0,398.0
+6,3,274.0,395.0
+0,5,335.0,386.0
+1,5,335.0,379.0
+0,5,305.0,379.0
+0,5,274.0,372.0
+0,5,182.0,371.0
+0,5,244.0,370.0
+6,2,182.0,368.0
+0,5,213.0,365.0
+6,2,213.0,359.0
+6,2,305.0,355.0
+6,2,274.0,353.0
+6,2,244.0,348.0
+0,3,182.0,347.0
+6,5,305.0,345.0
+6,5,335.0,344.0
+6,2,335.0,343.0
+6,4,213.0,342.0
+0,3,213.0,334.0
+1,5,182.0,330.0
+6,4,244.0,329.0
+1,5,274.0,325.0
+1,5,213.0,324.0
+6,4,335.0,324.0
+6,4,182.0,324.0
+6,4,274.0,323.0
+6,5,213.0,323.0
+1,5,305.0,322.0
+6,4,305.0,316.0
+1,5,244.0,315.0
+0,3,335.0,310.0
+0,4,182.0,310.0
+0,3,274.0,306.0
+0,4,244.0,305.0
+6,5,274.0,298.0
+0,4,213.0,292.0
+6,5,244.0,292.0
+1,4,213.0,290.0
+0,2,182.0,288.0
+0,4,274.0,287.0
+0,3,244.0,286.0
+0,2,274.0,283.0
+1,4,335.0,281.0
+0,4,335.0,280.0
+6,5,182.0,280.0
+0,2,244.0,276.0
+0,2,305.0,275.0
+0,4,305.0,272.0
+1,4,274.0,270.0
+1,4,244.0,270.0
+0,2,213.0,268.0
+1,4,182.0,267.0
+1,4,305.0,267.0
+0,3,305.0,255.0
+0,2,335.0,249.0
+]]></Data>
+			<StringTable contentKey="NPYIZNJGSYIY5PITGCOEOM4XUPIJEWBP" size="466" format="CSV" rowCount="7"><![CDATA["إدارة الضبط الحدودي"
+"إدارة المتابعة"
+"عدد المخالفين الذي تم ادراجهم ضمن البصمة العشرية"
+"عدد المخالفين الذي تم ادراجهم ضمن القوائم الوزارية"
+"عدد المخالفين الذي تم ادراجهم ضمن بصمة العين"
+"عدد المخالفين الذي تم ادراجهم ضمن بصمة الوجه"
+"مركز إيواء المخالفين"
+]]></StringTable>
+		</Result>
+		<Result ref="dd2634" type="relational" status="success" dataLevel="interactive" label="Results" dataLocale="en_US" consumerDataModel="aggregated" supportsExportDetail="true" supportsCustomQuery="true" sortLocale="en_US" tableDateModified="2026-02-07T07:24:40.340Z">
+			<Variables>
+				<StringVariable label="Department" ref="bi2636" varname="bi2636" column="c0"/>
+				<NumericVariable format="MONTH7" usage="categorical" label="Period" ref="bi11301" varname="bi11301" column="c1"/>
+				<NumericVariable format="F15." usage="quantitative" definedAggregation="average" label="Actual Value (1)" ref="bi2638" varname="bi2638" column="c2"/>
+			</Variables>
+			<Columns>
+				<StringColumn maxLength="1" colname="c0" encoding="text"/>
+				<NumericColumn dataType="date" colname="c1" encoding="text"/>
+				<NumericAggregations colname="c2" encoding="text">
+					<DataColumn dataType="double" aggregation="sum"/>
+					<DataColumn dataType="double" aggregation="count"/>
+				</NumericAggregations>
+			</Columns>
+			<DefinedColumnSortItems>
+				<DefinedMeasureSortItem variable="bi2638" sortDirection="descending"/>
+				<DefinedSortItem variable="bi2636" sortDirection="ascending"/>
+			</DefinedColumnSortItems>
+			<Data isIndexed="true" availableRowCount="30" contentKey="7ZE5WBZJN67GLSVKZZOZ7IRZ5K3RD6BB" size="504" format="CSV" rowCount="30" grandTotal="false" dataLayout="partiallyAggregated"><![CDATA[3,182.0,33.0,2.0
+3,335.0,31.0,2.0
+3,274.0,26.0,2.0
+3,305.0,23.0,2.0
+3,244.0,33.0,2.0
+3,213.0,37.0,2.0
+0,244.0,65.0,2.0
+0,182.0,69.0,2.0
+0,305.0,61.0,2.0
+0,335.0,59.0,2.0
+0,274.0,57.0,2.0
+0,213.0,79.0,2.0
+1,182.0,59.0,2.0
+1,335.0,60.0,2.0
+1,305.0,46.0,2.0
+1,274.0,48.0,2.0
+1,244.0,49.0,2.0
+1,213.0,56.0,2.0
+2,213.0,50.0,2.0
+2,182.0,44.0,2.0
+2,244.0,40.0,2.0
+2,335.0,38.0,2.0
+2,305.0,37.0,2.0
+2,274.0,35.0,2.0
+4,335.0,1.0,2.0
+4,305.0,5.0,2.0
+4,274.0,8.0,2.0
+4,244.0,7.0,2.0
+4,213.0,9.0,2.0
+4,182.0,7.0,2.0
+]]></Data>
+			<StringTable contentKey="BLI74HRWNIJP2HY247UJIGZLIY4LMTKB" size="255" format="CSV" rowCount="5"><![CDATA["إدارة جوازات المطار مبنى 1"
+"إدارة جوازات المطار مبنى 2"
+"إدارة جوازات المطار مبنى 3"
+"إدارة جوازات المطار مبنى آل مكتوم"
+"إدارة منافذ المستقبل"
+]]></StringTable>
+		</Result>
+	</Results>
+	<DataDefinitions>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd2460">
+			<BusinessItems>
+				<RelationalDataItem name="bi2456" base="bi695"/>
+				<RelationalDataItem name="bi2455" base="bi767"/>
+				<RelationalFilterItem name="bi2458">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2455,binned},&apos;تعزيز جودة حياة المعنيين&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalFilterItem name="bi2459">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2456,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2624" base="bi769"/>
+				<RelationalFilterItem name="bi2625">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2624,binned},&apos;خدمة  التحقيق ومتابعة الأجانب&apos;,&apos;خدمة  تنظيم العمل&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi4362" base="bi693"/>
+				<RelationalDataItem name="bi11289" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd2461">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2456"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi4362"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi4362" sortDirection="descending"/>
+						<SortItem ref="bi2456" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="noData" name="dd2454"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2458"/>
+					<BusinessItem ref="bi2459"/>
+					<BusinessItem ref="bi2625"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd2471">
+			<BusinessItems>
+				<RelationalDataItem name="bi2467" base="bi695"/>
+				<RelationalDataItem name="bi2466" base="bi767"/>
+				<RelationalFilterItem name="bi2469">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2466,binned},&apos;تعزيز جودة حياة المعنيين&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalFilterItem name="bi2470">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2467,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi4361" base="bi693"/>
+				<RelationalDataItem name="bi11290" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd2472">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2467"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi4361"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi4361" sortDirection="descending"/>
+						<SortItem ref="bi2467" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="noData" name="dd2465"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2469"/>
+					<BusinessItem ref="bi2470"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd2482">
+			<BusinessItems>
+				<RelationalDataItem name="bi2478" base="bi695"/>
+				<RelationalDataItem name="bi2477" base="bi767"/>
+				<RelationalFilterItem name="bi2480">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2477,binned},&apos;تعزيز جودة حياة المعنيين&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalFilterItem name="bi2481">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2478,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2626" base="bi769"/>
+				<RelationalFilterItem name="bi2627">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2626,binned},&apos;خدمة  التحقيق ومتابعة الأجانب&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi4360" base="bi693"/>
+				<RelationalDataItem name="bi11291" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd2483">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2478"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi4360"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi4360" sortDirection="descending"/>
+						<SortItem ref="bi2478" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="noData" name="dd2476"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2480"/>
+					<BusinessItem ref="bi2481"/>
+					<BusinessItem ref="bi2627"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd2525">
+			<BusinessItems>
+				<RelationalDataItem name="bi2522" base="bi695"/>
+				<RelationalFilterItem name="bi2524">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2522,binned},&apos;متوسط الوقت اللازم لتقديم خدمة التحقيق ومتابعة الأجانب&apos;,&apos;متوسط الوقت اللازم لتقديم خدمة تصاريح الإقامة&apos;,&apos;متوسط الوقت اللازم لتقديم خدمة تنظيم العمل&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2523" base="bi694"/>
+				<RelationalDataItem name="bi11292" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd2526">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi2523"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi2523" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd2521"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2524"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd2560">
+			<BusinessItems>
+				<RelationalDataItem name="bi2557" base="bi695"/>
+				<RelationalFilterItem name="bi2559">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2557,binned},&apos;متوسط الوقت اللازم لتقديم خدمة تنظيم العمل&apos;,&apos;متوسط الوقت المستغرق لتقديم الخدمات في مراكز تقديم الخدمة&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2558" base="bi694"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd2561">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi2558"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi2558" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd2556"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2559"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd2600">
+			<BusinessItems>
+				<RelationalDataItem name="bi2597" base="bi695"/>
+				<RelationalFilterItem name="bi2599">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2597,binned},&apos;متوسط الوقت اللازم لتقديم خدمة التحقيق ومتابعة الأجانب&apos;,&apos;مدة الإنتظار لخدمة  تنظيم  العمل&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi2598" base="bi694"/>
+				<RelationalDataItem name="bi11293" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd2601">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi2598"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi2598" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd2596"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2599"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd2939">
+			<BusinessItems>
+				<RelationalDataItem name="bi2936" base="bi768"/>
+				<RelationalDataItem name="bi2937" base="bi2211"/>
+				<RelationalDataItem name="bi2935" base="bi769"/>
+				<RelationalFilterItem name="bi2938">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2935,binned},&apos;قطاع المنافذ البحرية&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalFilterItem name="bi11009">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi2936,binned},&apos;آمر&apos;,&apos;إدارة أذونات الدخول&apos;,&apos;إدارة الإقامة&apos;,&apos;إدارة الضبط الحدودي&apos;,&apos;إدارة المتابعة&apos;,&apos;إدارة جوازات المطار مبنى 1&apos;,&apos;إدارة جوازات المطار مبنى 2&apos;,&apos;إدارة جوازات المطار مبنى 3&apos;,&apos;إدارة جوازات المطار مبنى آل مكتوم&apos;,&apos;إدارة جوازات المنافذ البرية&apos;,&apos;إدارة جوازات موانئ الحمرية والشندغة&apos;,&apos;إدارة جوازات ميناء جبل علي&apos;,&apos;إدارة مراكز سعادة المتعاملين بردبي&apos;,&apos;إدارة مراكز سعادة المتعاملين ديرة&apos;,&apos;إدارة منافذ المستقبل&apos;,&apos;بطلب من نائب مساعد المديرالعام&apos;,&apos;مركز إيواء المخالفين&apos;,&apos;مركز القيادة والتحكم الذكي&apos;,&apos;مركز فحص الوثائق&apos;),ismissing(${bi2936,binned}))</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi11294" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd2940">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2936"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi2937"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi2937" sortDirection="descending"/>
+						<SortItem ref="bi2936" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="truncate" name="dd2934"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2938"/>
+					<BusinessItem ref="bi11009"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd3026">
+			<BusinessItems>
+				<RelationalDataItem name="bi3025" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="relational" name="dd3027">
+				<RelationalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi3025"/>
+						</Axis>
+					</Axes>
+					<SortItems>
+						<SortItem ref="bi3025" sortDirection="ascending"/>
+					</SortItems>
+				</RelationalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="dropdown" maxRowsBehavior="truncate" name="dd3028"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd3040">
+			<BusinessItems>
+				<RelationalDataItem name="bi3036" base="bi693"/>
+				<RelationalDataItem name="bi3034" base="bi768"/>
+				<RelationalDataItem binOption="formatBin" fixedBinCardinality="300" maxCardinality="300" minCardinality="150" name="bi3035" base="bi690"/>
+				<RelationalFilterItem name="bi3039">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi3034,binned},&apos;إدارة الضبط الحدودي&apos;,&apos;بطلب من نائب مساعد المدير العام&apos;,&apos;مركز إيواء المخالفين&apos;,&apos;مركز فحص الوثائق&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi8332" base="bi695"/>
+				<RelationalFilterItem name="bi8333">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi8332,binned},&apos;عدد ضبطيات التزوير والانتحال&apos;)</Expression>
+				</RelationalFilterItem>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd3041">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi3034"/>
+							<BusinessItem ref="bi3035"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi3036"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<SortItem ref="bi3034" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="timeSeries" maxRowsBehavior="noData" name="dd3031"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi3039"/>
+					<BusinessItem ref="bi8333"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd3115">
+			<BusinessItems>
+				<RelationalDataItem name="bi3186" base="bi693"/>
+				<RelationalDataItem name="bi3197" base="bi695"/>
+				<RelationalFilterItem name="bi3198">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi3197,binned},&apos;نسبة سعادة موظفي مركز إيواء المخالفين&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi11295" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="procedural" name="dd3116">
+				<ProceduralQuery type="standard">
+					<Arguments>
+						<ListArgument purpose="column">
+							<ReferenceValue>bi3186</ReferenceValue>
+						</ListArgument>
+					</Arguments>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="customContent" maxRowsBehavior="truncate" name="dd3117"/>
+					<ResultDefinition purpose="formatted" maxRowsLookup="customContent" maxRowsBehavior="truncate" format="JSONX" name="dd3118"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi3198"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd3143">
+			<BusinessItems>
+				<RelationalDataItem name="bi3184" base="bi693"/>
+				<RelationalDataItem name="bi3187" base="bi695"/>
+				<RelationalFilterItem name="bi3188">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi3187,binned},&apos;نسبة المخالفين المضبوطين من اجمالي المخالفين في النظام الجنائي الموحد&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi11296" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="procedural" name="dd3144">
+				<ProceduralQuery type="standard">
+					<Arguments>
+						<ListArgument purpose="column">
+							<ReferenceValue>bi3184</ReferenceValue>
+						</ListArgument>
+					</Arguments>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="customContent" maxRowsBehavior="truncate" name="dd3141"/>
+					<ResultDefinition purpose="formatted" maxRowsLookup="customContent" maxRowsBehavior="truncate" format="JSONX" name="dd3142"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi3188"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd3157">
+			<BusinessItems>
+				<RelationalDataItem name="bi3183" base="bi693"/>
+				<RelationalDataItem name="bi3191" base="bi695"/>
+				<RelationalFilterItem name="bi3192">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi3191,binned},&apos;نسبة المخالفين المبعدين بإدراج بصمة عين&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi11297" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="procedural" name="dd3158">
+				<ProceduralQuery type="standard">
+					<Arguments>
+						<ListArgument purpose="column">
+							<ReferenceValue>bi3183</ReferenceValue>
+						</ListArgument>
+					</Arguments>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="customContent" maxRowsBehavior="truncate" name="dd3155"/>
+					<ResultDefinition purpose="formatted" maxRowsLookup="customContent" maxRowsBehavior="truncate" format="JSONX" name="dd3156"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi3192"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd3171">
+			<BusinessItems>
+				<RelationalDataItem name="bi3185" base="bi693"/>
+				<RelationalDataItem name="bi3193" base="bi695"/>
+				<RelationalFilterItem name="bi3194">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi3193,binned},&apos;نسبة الالتزام بالزمن المحدد في الترحيل والابعاد&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi11298" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="procedural" name="dd3172">
+				<ProceduralQuery type="standard">
+					<Arguments>
+						<ListArgument purpose="column">
+							<ReferenceValue>bi3185</ReferenceValue>
+						</ListArgument>
+					</Arguments>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="customContent" maxRowsBehavior="truncate" name="dd3169"/>
+					<ResultDefinition purpose="formatted" maxRowsLookup="customContent" maxRowsBehavior="truncate" format="JSONX" name="dd3170"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi3194"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd3205">
+			<BusinessItems>
+				<RelationalDataItem name="bi3203" base="bi2211"/>
+				<RelationalDataItem name="bi3202" base="bi695"/>
+				<RelationalFilterItem name="bi3204">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi3202,binned},&apos;نسبة الاستباقية الأمنية في حجز ملفات المشتبة بهم والمطلوبين&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi11299" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd3206">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column"/>
+						<Axis type="row">
+							<BusinessItem ref="bi3203"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi3203" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="keyValue" maxRowsBehavior="truncate" name="dd3201"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi3204"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd3052">
+			<BusinessItems>
+				<RelationalDataItem name="bi3047" base="bi695"/>
+				<RelationalDataItem name="bi3049" base="bi693"/>
+				<RelationalDataItem name="bi3046" base="bi769"/>
+				<RelationalFilterItem name="bi3050">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi3046,binned},&apos;قطاع متابعة المخالفين والاجانب&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalFilterItem name="bi3051">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi3047,binned},&apos;عدد المخالفين الذي تم ادراجهم ضمن البصمة العشرية&apos;,&apos;عدد المخالفين الذي تم ادراجهم ضمن القوائم الوزارية&apos;,&apos;عدد المخالفين الذي تم ادراجهم ضمن بصمة العين&apos;,&apos;عدد المخالفين الذي تم ادراجهم ضمن بصمة الوجه&apos;)</Expression>
+				</RelationalFilterItem>
+				<MultidimensionalDataItem name="bi3048" base="bi1533"/>
+				<RelationalDataItem name="bi11300" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd3053">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi3048"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi3049"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi3049" sortDirection="descending"/>
+						<SortItem ref="bi3048" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="truncate" name="dd3045"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi3050"/>
+					<BusinessItem ref="bi3051"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd10000">
+			<BusinessItems>
+				<RelationalDataItem name="bi10664" base="bi694"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="procedural" name="dd10001">
+				<ProceduralQuery type="standard">
+					<Arguments>
+						<ListArgument purpose="column">
+							<ReferenceValue>bi10664</ReferenceValue>
+						</ListArgument>
+					</Arguments>
+				</ProceduralQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="customContent" maxRowsBehavior="truncate" name="dd10002"/>
+					<ResultDefinition purpose="formatted" maxRowsLookup="customContent" maxRowsBehavior="truncate" format="JSONX" name="dd10003"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds688" name="dd2632">
+			<BusinessItems>
+				<RelationalDataItem name="bi2636" base="bi768"/>
+				<RelationalDataItem name="bi2638" base="bi2211"/>
+				<RelationalDataItem name="bi2639" base="bi769"/>
+				<RelationalFilterItem name="bi2640">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>in(${bi2639,binned},&apos;قطاع المنافذ الجوية&apos;)</Expression>
+				</RelationalFilterItem>
+				<RelationalFilterItem name="bi10990">
+					<EditorProperties>
+						<Property key="complexity">SINGLE_DATA_ITEM</Property>
+						<Property key="interactiveEditingAllowed">TRUE</Property>
+					</EditorProperties>
+					<Expression>or(in(${bi2636,binned},&apos;آمر&apos;,&apos;إدارة أذونات الدخول&apos;,&apos;إدارة الإقامة&apos;,&apos;إدارة الضبط الحدودي&apos;,&apos;إدارة المتابعة&apos;,&apos;إدارة جوازات المطار مبنى 1&apos;,&apos;إدارة جوازات المطار مبنى 2&apos;,&apos;إدارة جوازات المطار مبنى 3&apos;,&apos;إدارة جوازات المطار مبنى آل مكتوم&apos;,&apos;إدارة جوازات المنافذ البرية&apos;,&apos;إدارة جوازات موانئ الحمرية والشندغة&apos;,&apos;إدارة جوازات ميناء جبل علي&apos;,&apos;إدارة جوازات ميناء راشد&apos;,&apos;إدارة مراكز سعادة المتعاملين بردبي&apos;,&apos;إدارة مراكز سعادة المتعاملين ديرة&apos;,&apos;إدارة منافذ المستقبل&apos;,&apos;مركز إيواء المخالفين&apos;,&apos;مركز فحص الوثائق&apos;),ismissing(${bi2636,binned}))</Expression>
+				</RelationalFilterItem>
+				<RelationalDataItem name="bi11301" base="bi690"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds688" type="multidimensional" name="dd2633">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi2636"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi2638"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi2638" sortDirection="descending"/>
+						<SortItem ref="bi2636" sortDirection="ascending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="graphDefault" maxRowsBehavior="truncate" name="dd2634"/>
+				</ResultDefinitions>
+			</DataDefinition>
+			<AppliedFilters>
+				<DetailFilters>
+					<BusinessItem ref="bi2640"/>
+					<BusinessItem ref="bi10990"/>
+				</DetailFilters>
+			</AppliedFilters>
+		</ParentDataDefinition>
+		<ParentDataDefinition childQueryRelationship="independent" status="executable" dataSource="ds11010" name="dd10997">
+			<BusinessItems>
+				<RelationalDataItem name="bi11015" base="bi11012"/>
+				<RelationalDataItem name="bi11017" base="bi11011"/>
+			</BusinessItems>
+			<DataDefinition dataSource="ds11010" type="multidimensional" name="dd10998">
+				<MultidimensionalQuery detail="false">
+					<Axes>
+						<Axis type="column">
+							<BusinessItem ref="bi11015"/>
+						</Axis>
+						<Axis type="row">
+							<BusinessItem ref="bi11017"/>
+						</Axis>
+					</Axes>
+					<ColumnSortItems>
+						<MeasureSortItem ref="bi11017" sortDirection="descending"/>
+					</ColumnSortItems>
+				</MultidimensionalQuery>
+				<ResultDefinitions>
+					<ResultDefinition purpose="primary" maxRowsLookup="wordCloud" maxRowsBehavior="truncate" name="dd10999"/>
+				</ResultDefinitions>
+			</DataDefinition>
+		</ParentDataDefinition>
+	</DataDefinitions>
+	<DataSources>
+		<DataSource label="NEW SYNTHETIC DATA V3" type="relational" name="ds688">
+			<CasResource server="cas-shared-default" library="Public" table="NEW SYNTHETIC DATA V3" locale="en"/>
+			<BusinessItemFolder>
+				<DataItem name="bi689" xref="الاتجاه"/>
+				<DataItem name="bi690" label="Period" xref="الفترة" format="MONTH7"/>
+				<DataItem name="bi693" label="القيمة الفعلية" xref="القيمة الفعلية" aggregation="sum"/>
+				<DataItem name="bi694" label="Target Value" xref="القيمة المستهدفة" aggregation="average"/>
+				<DataItem name="bi695" label="KPI" xref="المؤشر"/>
+				<DataItem name="bi696" xref="الوحدات"/>
+				<DataItem name="bi698" xref="نوع المؤشر"/>
+				<PredefinedDataItem calculation="totalCount" name="bi699" label="Frequency" usage="quantitative" format="COMMA12."/>
+				<PredefinedDataItem calculation="totalCountPercent" name="bi700" label="Frequency Percent" usage="quantitative" format="PERCENT20.2"/>
+				<GroupedItem grouping="gr731" dataType="string" label="نسب المتعاملين" name="bi732">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi695" variable="var730"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<DataItem name="bi767" label="Standard Procedure " xref="الإجراء القياسي"/>
+				<DataItem name="bi768" label="Department" xref="الاداره"/>
+				<DataItem name="bi769" label="Sector" xref="القطاع"/>
+				<GroupedItem grouping="gr1309" dataType="string" label="الخدمة" name="bi1310">
+					<GroupingParameters>
+						<GroupingParameter parameter="bi695" variable="var1308"/>
+					</GroupingParameters>
+				</GroupedItem>
+				<Hierarchy name="bi1533" label="Department - KPI">
+					<Level ref="bi768"/>
+					<Level ref="bi695"/>
+				</Hierarchy>
+				<DataItem name="bi2211" label="Actual Value (1)" xref="القيمة الفعلية" aggregation="average"/>
+				<DataItem name="bi2975" xref="Actual Vs Target Percent"/>
+			</BusinessItemFolder>
+		</DataSource>
+		<DataSource label="DXB_35_SENTIMENTS" type="relational" name="ds11010">
+			<CasResource server="cas-shared-default" library="Public" table="DXB_35_SENTIMENTS" locale="en_US"/>
+			<BusinessItemFolder>
+				<DataItem name="bi11011" xref="frequency"/>
+				<DataItem name="bi11012" xref="sentiment"/>
+				<PredefinedDataItem calculation="totalCount" name="bi11013" label="Frequency" usage="quantitative" format="COMMA12."/>
+				<PredefinedDataItem calculation="totalCountPercent" name="bi11014" label="Frequency Percent" usage="quantitative" format="PERCENT20.2"/>
+			</BusinessItemFolder>
+		</DataSource>
+	</DataSources>
+	<VisualElements>
+		<VisualContainer containerType="precision" name="ve2619" label="Main Container (1) (1) (1)" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="precision" name="ve2607" label="Zone Middle Top" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<Title auto="false"><P class="styleForTitle_paragraph1"><Span class="styleForTitle_span1">Smart Gate Processing Time </Span></P></Title>
+		</VisualContainer>
+		<Graph graphType="pie" supplementalVisuals="ve2462" resultDefinitions="dd2454" name="ve2463" data="dd2460" label="Pie - L" applyDynamicBrushes="yes" sourceInteractionVariables="bi2456">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11289</Property>
+			</EditorProperties>
+			<Conditions>
+				<Condition ref="rg8125">
+					<ConditionParameters>
+						<ConditionParameter parameter="bi2456"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="character" type="character">
+                <DefaultValues>
+                    <Value>dd2454.bi2456</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2454.bi4362</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" type="character"/>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2454.bi2456</Value>
+                    <Value>dd2454.bi4362</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataMatrix cellHeightMin="1px" cellWidthMin="1px" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeRegion>
+            <PieChart name="PieChart" tipListPolicy="replace" _stmt="piechart" compactLabelFormats="true" categoryOrder="data" display="NOPIEHEADER" start="90" stat="none" dataLabelContent="NONE" includeMissingGroup="true" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP">
+                <DonutOpts holeContent="NONE"/>
+            </PieChart>
+        </LayoutPrototypeRegion>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend legendTitlePosition="top" allowCollapsed="false" visible="off">
+        <AutoLegend>
+            <GraphNames>
+                <Value>PieChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrameSortOrder="ascending_unformatted" keyFrame="KEY_FRAME"/>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2454" name="ve2462" data="dd2460" applyDynamicBrushes="yes" sourceInteractionVariables="bi2456">
+			<Columns>
+				<Column variable="bi2456"/>
+				<Column variable="bi4362"/>
+			</Columns>
+		</Table>
+		<Graph graphType="pie" supplementalVisuals="ve2473" resultDefinitions="dd2465" name="ve2474" data="dd2471" label="Pie - M" applyDynamicBrushes="yes" sourceInteractionVariables="bi2467">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11290</Property>
+			</EditorProperties>
+			<Conditions>
+				<Condition ref="rg8124">
+					<ConditionParameters>
+						<ConditionParameter parameter="bi2467"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="character" type="character">
+                <DefaultValues>
+                    <Value>dd2465.bi2467</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2465.bi4361</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" type="character"/>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2465.bi2467</Value>
+                    <Value>dd2465.bi4361</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataMatrix cellHeightMin="1px" cellWidthMin="1px" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeRegion>
+            <PieChart name="PieChart" tipListPolicy="replace" _stmt="piechart" compactLabelFormats="true" categoryOrder="data" display="NOPIEHEADER" start="90" stat="none" dataLabelContent="NONE" includeMissingGroup="true" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP">
+                <DonutOpts holeContent="NONE"/>
+            </PieChart>
+        </LayoutPrototypeRegion>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend legendTitlePosition="top" allowCollapsed="false" visible="off">
+        <AutoLegend>
+            <GraphNames>
+                <Value>PieChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrameSortOrder="ascending_unformatted" keyFrame="KEY_FRAME"/>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2465" name="ve2473" data="dd2471" applyDynamicBrushes="yes" sourceInteractionVariables="bi2467">
+			<Columns>
+				<Column variable="bi2467"/>
+				<Column variable="bi4361"/>
+			</Columns>
+		</Table>
+		<Graph graphType="pie" supplementalVisuals="ve2484" resultDefinitions="dd2476" name="ve2485" data="dd2482" label="Pie - R" applyDynamicBrushes="yes" sourceInteractionVariables="bi2478">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11291</Property>
+			</EditorProperties>
+			<Conditions>
+				<Condition ref="rg8123">
+					<ConditionParameters>
+						<ConditionParameter parameter="bi2478"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="character" type="character">
+                <DefaultValues>
+                    <Value>dd2476.bi2478</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2476.bi4360</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" type="character"/>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2476.bi2478</Value>
+                    <Value>dd2476.bi4360</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataMatrix cellHeightMin="1px" cellWidthMin="1px" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeRegion>
+            <PieChart name="PieChart" tipListPolicy="replace" _stmt="piechart" compactLabelFormats="true" categoryOrder="data" display="NOPIEHEADER" start="90" stat="none" dataLabelContent="NONE" includeMissingGroup="true" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP">
+                <DonutOpts holeContent="NONE"/>
+            </PieChart>
+        </LayoutPrototypeRegion>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend legendTitlePosition="top" allowCollapsed="false" visible="off">
+        <AutoLegend>
+            <GraphNames>
+                <Value>PieChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrameSortOrder="ascending_unformatted" keyFrame="KEY_FRAME"/>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2476" name="ve2484" data="dd2482" applyDynamicBrushes="yes" sourceInteractionVariables="bi2478">
+			<Columns>
+				<Column variable="bi2478"/>
+				<Column variable="bi4360"/>
+			</Columns>
+		</Table>
+		<Text refresh="fixed" refreshRate="1200" name="ve2490" label="Text R" selectionDisabled="true" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<P class="paragraph1"><Span class="span1">Terminal 1</Span></P>
+		</Text>
+		<Text name="ve2495" label="Text M" selectionDisabled="true" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<P class="paragraph1"><Span class="span1">Terminal 2</Span></P>
+		</Text>
+		<VisualContainer containerType="precision" name="ve2535" label="pie val middle" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Text name="ve2510" label="Text 1 (1) (1) (1) (2) (1) (3)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Average Time (s)</Span></P>
+		</Text>
+		<Graph graphType="keyValue" supplementalVisuals="ve2527" resultDefinitions="dd2521" name="ve2528" data="dd2525" label="Key value - القيمة المستهدفة 1" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11292</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd2521.bi2523</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="character" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2521.bi2523</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="CATEGORYVALUE RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="center" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <KeyAttrs color="11440181"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2521" name="ve2527" data="dd2525" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi2523"/>
+			</Columns>
+		</Table>
+		<VisualContainer containerType="precision" name="ve2570" label="pie val left" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Text name="ve2545" label="Text 1 (1) (1) (1) (2) (1) (2) (1)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Average TIme (s)</Span></P>
+		</Text>
+		<Graph graphType="keyValue" supplementalVisuals="ve2562" resultDefinitions="dd2556" name="ve2563" data="dd2560" label="Key value - القيمة المستهدفة 2" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd2556.bi2558</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="character" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2556.bi2558</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="CATEGORYVALUE RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="center" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <KeyAttrs color="11440181"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2556" name="ve2562" data="dd2560" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi2558"/>
+			</Columns>
+		</Table>
+		<VisualContainer containerType="precision" name="ve2605" label="pie val right" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Text name="ve2580" label="Text 1 (1) (1) (1) (2) (1) (1) (1)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Average Time (s) </Span></P>
+		</Text>
+		<Graph graphType="keyValue" supplementalVisuals="ve2602" resultDefinitions="dd2596" name="ve2603" data="dd2600" label="Key value - القيمة المستهدفة 3" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11293</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd2596.bi2598</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" assignedType="character" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2596.bi2598</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="CATEGORYVALUE RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="center" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <KeyAttrs color="11440181"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2596" name="ve2602" data="dd2600" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi2598"/>
+			</Columns>
+		</Table>
+		<VisualContainer containerType="precision" name="ve2615" label="Zone Middle Bottom" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="precision" name="ve2617" label="Banner (1)" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Image scaleType="scaleToFit" file="ve2623.jpg" name="ve2623" label="Image 1" selectionDisabled="true"/>
+		<VisualContainer containerType="stacking" name="ve2629" label="Stacking container 1" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<StackNavigationControl horizontalPosition="center" verticalPosition="top" buttonDirection="horizontal" buttonType="tab"/>
+		</VisualContainer>
+		<Graph graphType="bar" supplementalVisuals="ve2941" resultDefinitions="dd2934" name="ve2948" data="dd2939" label="Seaports Sector" applyDynamicBrushes="yes" sourceInteractionVariables="bi2936">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="measureAxisLayout">sharedAxis</Property>
+				<Property key="addedInteractionQueryDataItems">bi11294</Property>
+			</EditorProperties>
+			<Conditions>
+				<Condition ref="cd2955">
+					<ConditionParameters>
+						<ConditionParameter variable="bi1" parameter="bi2937"/>
+					</ConditionParameters>
+				</Condition>
+				<Condition ref="cd11006" nonVisual="false">
+					<ConditionParameters>
+						<ConditionParameter variable="bi1" parameter="bi2937"/>
+					</ConditionParameters>
+				</Condition>
+				<Condition ref="cd11008">
+					<ConditionParameters>
+						<ConditionParameter variable="bi1" parameter="bi2937"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="character" type="character">
+                <DefaultValues>
+                    <Value>dd2934.bi2936</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2934.bi2937</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" type="character"/>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2934.bi2936</Value>
+                    <Value>dd2934.bi2937</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_44" data="dd2934"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_44" cellHeightMin="1px" cellWidthMin="1px" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D>
+            <BarChartParm name="BarChart" tipListPolicy="replace" _stmt="barchart" compactLabelFormats="true" groupDisplay="cluster" orient="horizontal" barWidth="0.959999978" stat="none" segmentLabel="true" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP">
+                <SegmentLabelAttrs size="10pt"/>
+            </BarChartParm>
+            <XAxisOpts name="categoryAxis" display="NONE" gridDisplay="off">
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+            </XAxisOpts>
+            <YAxisOpts display="TICKVALUES" gridDisplay="off" reverse="true">
+                <DiscreteOpts tickValueFitPolicy="staggertruncatedrop" sortOrder="data" tickValueAppearance="auto"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <TickValueAttrs size="8pt" weight="bold"/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend legendTitlePosition="top" allowCollapsed="false" visible="off">
+        <AutoLegend>
+            <GraphNames>
+                <Value>BarChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrameSortOrder="ascending_unformatted" keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="categoryAxis"/>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2934" name="ve2941" data="dd2939" applyDynamicBrushes="yes" sourceInteractionVariables="bi2936">
+			<Columns>
+				<Column variable="bi2936"/>
+				<Column variable="bi2937"/>
+			</Columns>
+		</Table>
+		<Prompt required="true" resultDefinitions="dd3028" name="ve3029" data="dd3026" label="Drop-down list - الفترة 1" selectionDisabled="true" applyDynamicBrushes="promptsOnly" sourceInteractionVariables="bi3025">
+			<EditorProperties>
+				<Property key="autoChartCategory">CONTROL</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+			<ComboBox valueVariable="bi3025"/>
+		</Prompt>
+		<VisualContainer containerType="precision" name="ve3095" label="Zone Left" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<Title auto="false"><P class="styleForTitle_paragraph1"><Span class="styleForTitle_span1"> Service Quality Monitoring</Span></P></Title>
+		</VisualContainer>
+		<Graph graphType="timeSeries" supplementalVisuals="ve3042" resultDefinitions="dd3031" name="ve3043" data="dd3040" label="Total Forgery &amp; Fraud Incidents (1)" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="timeSeriesBinOption">formatBin</Property>
+				<Property key="timeSeriesFixedBinCardinality">300</Property>
+			</EditorProperties>
+			<Title auto="false"><P class="styleForTitle_paragraph1"><Span class="styleForTitle_span1">Incidents</Span></P></Title>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="TIME" description="TIME_VAR" required="true" assignedType="any" type="time">
+                <DefaultValues>
+                    <Value>dd3031.bi3035</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="RESPONSE_VAR" required="true" assignedType="any" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd3031.bi3036</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" assignedType="any" type="character">
+                <DefaultValues>
+                    <Value>dd3031.bi3034</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd3031.bi3036</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_241" data="dd3031"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_241" cellHeightMin="1px" cellWidthMin="1px" includeMissingClass="true">
+        <LayoutPrototypeOverlay2D wallDisplay="NONE">
+            <TimeSeriesPlot name="TimeSeriesPlot" dataTransparency="0" tipListPolicy="replace" _stmt="timeseriesplot" compactLabelFormats="true" primary="true" break="true" fadeType="auto" display="NOMARKERS NOFILL" groupDisplay="overlay" auxiliary="HIDDEN" tip="TIP" group="GROUP" time="TIME" responseVars="RESPONSE"/>
+            <XAxisOpts name="categoryAxis" display="TICKVALUES" gridDisplay="on">
+                <DiscreteOpts tickValueAppearance="auto"/>
+                <TimeOpts interval="derived" splitTickValue="false" tickValueFormat="DATA"/>
+            </XAxisOpts>
+            <YAxisOpts display="TICKVALUES" gridDisplay="on" reverse="false">
+                <DiscreteOpts/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <TimeOpts/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend hAlign="center" vAlign="bottom" legendTitlePosition="top" position="bottom" allowCollapsed="false" visible="off">
+        <AutoLegend sortOrder="ascending">
+            <GraphNames>
+                <Value>TimeSeriesPlot</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="categoryAxis"/>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd3031" name="ve3042" data="dd3040" applyDynamicBrushes="yes" sourceInteractionVariables="bi3034 bi3035">
+			<Columns>
+				<Column variable="bi3035"/>
+				<Column variable="bi3036"/>
+				<Column variable="bi3034"/>
+			</Columns>
+		</Table>
+		<WebContent url="https://gauges-hxeubrene0dchxh2.canadacentral-01.azurewebsites.net/smiley%20Gauge.html" webContentType="webDataContent" supplementalVisuals="ve3126" resultDefinitions="dd3117 dd3118" name="ve3114" data="dd3115" label="Smiley Face" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11295</Property>
+			</EditorProperties>
+		</WebContent>
+		<Table columnSizing="autoFill" resultDefinitions="dd3117" name="ve3126" data="dd3115" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3186"/>
+			</Columns>
+		</Table>
+		<WebContent url="https://gauges-hxeubrene0dchxh2.canadacentral-01.azurewebsites.net/Gadget%20Red2Green.html" webContentType="webDataContent" supplementalVisuals="ve3145" resultDefinitions="dd3141 dd3142" name="ve3146" data="dd3143" label="Gadget Left" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11296</Property>
+			</EditorProperties>
+		</WebContent>
+		<Table columnSizing="autoFill" resultDefinitions="dd3141" name="ve3145" data="dd3143" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3184"/>
+			</Columns>
+		</Table>
+		<WebContent url="https://gauges-hxeubrene0dchxh2.canadacentral-01.azurewebsites.net/Gadget%20Red2Green.html" webContentType="webDataContent" supplementalVisuals="ve3159" resultDefinitions="dd3155 dd3156" name="ve3160" data="dd3157" label="Gadget RIght" selectionDisabled="true" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11297</Property>
+			</EditorProperties>
+		</WebContent>
+		<Table columnSizing="autoFill" resultDefinitions="dd3155" name="ve3159" data="dd3157" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3183"/>
+			</Columns>
+		</Table>
+		<WebContent url="https://gauges-hxeubrene0dchxh2.canadacentral-01.azurewebsites.net/Pi%20Chart%20Red2Green.html" webContentType="webDataContent" supplementalVisuals="ve3173" resultDefinitions="dd3169 dd3170" name="ve3174" data="dd3171" label="Pie Gauge" selectionDisabled="true" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11298</Property>
+			</EditorProperties>
+		</WebContent>
+		<Table columnSizing="autoFill" resultDefinitions="dd3169" name="ve3173" data="dd3171" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3185"/>
+			</Columns>
+		</Table>
+		<VisualContainer containerType="precision" name="ve3200" label="Sneakers" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Graph graphType="keyValue" supplementalVisuals="ve3207" resultDefinitions="dd3201" name="ve3208" data="dd3205" label="Key value - القيمة الفعلية (1) 5" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+				<Property key="previousShowMeasureValue">true</Property>
+				<Property key="previousShowMeasureLabel">true</Property>
+				<Property key="previousShowCategoryValue">true</Property>
+				<Property key="previousShowCategoryLabel">true</Property>
+				<Property key="previousShowAggregation">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11299</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd3201.bi3203</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="false" type="character"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd3201.bi3203</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutDataPanel cellHeightMin="1px" cellWidthMin="1px" rowGutter="4px" columnGutter="6px" headerLabelDisplay="none" includeMissingClass="true" scroll="true" classVars="CATEGORY">
+        <LayoutPrototypeRegion>
+            <KeyValue name="KeyValue" tipListPolicy="replace" _stmt="keyValue" display="CATEGORYLABEL CATEGORYVALUE RESPONSEVALUE" hAlign="center" justify="center" key="responsevalue" vAlign="center" tip="TIP" category="CATEGORY" response="RESPONSE">
+                <KeyAttrs color="16777215"/>
+            </KeyValue>
+        </LayoutPrototypeRegion>
+    </LayoutDataPanel>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd3201" name="ve3207" data="dd3205" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi3203"/>
+			</Columns>
+		</Table>
+		<Image scaleType="scale" file="ve3217.png" name="ve3217" label="Image 2 (1) (1)" selectionDisabled="true"/>
+		<Text name="ve3225" label="Text 2 (1)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Service Excellence Score</Span></P>
+		</Text>
+		<Image scaleType="scale" file="ve4365.png" name="ve4365" label="Image 3 (1)" selectionDisabled="true"/>
+		<Image scaleType="scale" file="ve4388.png" name="ve4388" label="Image 2 (2) (1) (2)" selectionDisabled="true"/>
+		<VisualContainer containerType="precision" name="ve5906" label="Zone Left _1" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="precision" name="ve5908" label="Precision container 5" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="precision" name="ve5919" label="Precision container 6" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="precision" name="ve5926" label="Precision container 7" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Text name="ve5924" label="Text 1 (1) (3) (1) (1)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Customer Satisfaction (%)</Span></P>
+		</Text>
+		<VisualContainer containerType="precision" name="ve5933" label="Precision container 8" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="precision" name="ve5940" label="Precision container 9" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<VisualContainer containerType="precision" name="ve6351" label="Zone Left _2" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+		</VisualContainer>
+		<Text name="ve2500" label="Text L" selectionDisabled="true" applyDynamicBrushes="no">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<P class="paragraph1"><Span class="span1">Terminal 3</Span></P>
+		</Text>
+		<Text name="ve8121" label="Text 2 (2) (1)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Case Response Monitoring</Span></P>
+		</Text>
+		<Image scaleType="scale" file="ve8743.png" name="ve8743" label="Image 2" selectionDisabled="true"/>
+		<Graph graphType="bar" supplementalVisuals="ve3054" resultDefinitions="dd3045" name="ve3055" data="dd3052" label="Number of Violators (1)" applyDynamicBrushes="yes" sourceInteractionVariables="bi3048">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="addedInteractionQueryDataItems">bi11300</Property>
+			</EditorProperties>
+			<Title auto="false"><P class="styleForTitle_paragraph1"><Span class="styleForTitle_span1">Service Requests Completed </Span></P></Title>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel" displayOptionPolicy="union">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="character" type="character">
+                <DefaultValues>
+                    <Value>dd3045.bi3048</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd3045.bi3049</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" type="character"/>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="character" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd3045.bi3049</Value>
+                    <Value>dd3045.bi3048</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_137" data="dd3045"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_137" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D wallDisplay="NONE">
+            <BarChartParm name="DRM_2" dataTransparency="0.150000005" tipListPolicy="replace" _stmt="barchart" compactLabelFormats="true" groupDisplay="cluster" orient="vertical" barWidth="0.600000023" clusterBarWidth="0.850000023" stat="none" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP">
+                <CompactLabelFormatOpts scaleType="value" precisionType="number"/>
+                <ConnectAttrs transparency="0.170000001"/>
+            </BarChartParm>
+            <XAxisOpts name="AxisOptions_1010" type="discrete" display="LINE TICKS TICKVALUES" gridDisplay="off" reverse="false">
+                <DiscreteOpts tickValueFitPolicy="staggertruncatedrop" sortOrder="data" tickValueAppearance="hyperlink"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+            </XAxisOpts>
+            <YAxisOpts name="AxisOptions_1020" display="TICKVALUES" gridDisplay="on" reverse="false">
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend legendTitlePosition="top" allowCollapsed="true">
+        <AutoLegend>
+            <GraphNames>
+                <Value>DRM_2</Value>
+            </GraphNames>
+        </AutoLegend>
+        <TitleAttrs color="15658994"/>
+    </LayoutGlobalLegend>
+    <Animation keyFrameSortOrder="ascending_unformatted" keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" reverseOrthogonalAxis="false" reverseOrthogonal2Axis="false" visible="off" axis="AxisOptions_1010"/>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd3045" name="ve3054" data="dd3052" applyDynamicBrushes="yes" sourceInteractionVariables="bi3048">
+			<Columns>
+				<Column variable="bi3048"/>
+				<Column variable="bi3049"/>
+			</Columns>
+		</Table>
+		<Text name="ve5912" label="Text 1 (1) (3)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Employee Happiness Score</Span></P>
+		</Text>
+		<Text name="ve5931" label="Text 1 (1) (3) (2)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Terminal Efficiency Score (%)</Span></P>
+		</Text>
+		<Text name="ve5938" label="Text 1 (1) (3) (2) (1)" selectionDisabled="true" applyDynamicBrushes="no">
+			<P class="paragraph1"><Span class="span1">Smart Gate Uptime (%)</Span></P>
+		</Text>
+		<WebContent url="https://demo-git-321.github.io/BlueMapWithBokeh/map.html" webContentType="webDataContent" supplementalVisuals="ve10011" resultDefinitions="dd10002 dd10003" name="ve9999" data="dd10000" label="Data-driven content - Sector 1" selectionDisabled="true" applyDynamicBrushes="yes">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+		</WebContent>
+		<Table columnSizing="autoFill" resultDefinitions="dd10002" name="ve10011" data="dd10000" applyDynamicBrushes="yes">
+			<Columns>
+				<Column variable="bi10664"/>
+			</Columns>
+		</Table>
+		<VisualContainer containerType="precision" name="ve10987" label="RIGHT SIDE" selectionDisabled="true">
+			<EditorProperties>
+				<Property key="isPrecision">true</Property>
+				<Property key="isAutoLabel">false</Property>
+			</EditorProperties>
+			<Title auto="false"><P class="styleForTitle_paragraph1"><Span class="styleForTitle_span1">Service Centers Map</Span></P></Title>
+		</VisualContainer>
+		<Graph graphType="bar" supplementalVisuals="ve2635" resultDefinitions="dd2634" name="ve2631" data="dd2632" label="Airports Sector" applyDynamicBrushes="yes" sourceInteractionVariables="bi2636">
+			<EditorProperties>
+				<Property key="isAutoLabel">false</Property>
+				<Property key="measureAxisLayout">sharedAxis</Property>
+				<Property key="addedInteractionQueryDataItems">bi11301</Property>
+			</EditorProperties>
+			<Conditions>
+				<Condition ref="cd2789">
+					<ConditionParameters>
+						<ConditionParameter variable="bi1" parameter="bi2638"/>
+					</ConditionParameters>
+				</Condition>
+				<Condition ref="cd11002">
+					<ConditionParameters>
+						<ConditionParameter variable="bi1" parameter="bi2638"/>
+					</ConditionParameters>
+				</Condition>
+				<Condition ref="cd11004">
+					<ConditionParameters>
+						<ConditionParameter variable="bi1" parameter="bi2638"/>
+					</ConditionParameters>
+				</Condition>
+			</Conditions>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="CATEGORY" description="CATEGORY_VAR" required="true" assignedType="character" type="character">
+                <DefaultValues>
+                    <Value>dd2634.bi2636</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="RESPONSE" description="MEASURE_VAR" required="true" assignedType="numeric" type="numeric" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2634.bi2638</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="GROUP" description="SUBGROUP_VAR" required="false" type="character"/>
+            <DynVar name="COLUMN" description="HORIZONTAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="ROW" description="VERTICAL_SERIES_VAR" required="false" type="character" multiplesAllowed="true"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd2634.bi2636</Value>
+                    <Value>dd2634.bi2638</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="KEY_FRAME" description="ANIMATION" required="false" type="time" multiplesAllowed="false"/>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+        <DataNameMap>
+            <Entry model="LayoutDataMatrix_44" data="dd2634"/>
+        </DataNameMap>
+    </Meta>
+    <LayoutDataMatrix name="LayoutDataMatrix_44" cellHeightMin="1px" cellWidthMin="1px" includeMissingClass="true" rowVars="ROW" columnVars="COLUMN">
+        <LayoutPrototypeOverlay2D>
+            <BarChartParm name="BarChart" tipListPolicy="replace" _stmt="barchart" compactLabelFormats="true" groupDisplay="cluster" orient="horizontal" barWidth="0.959999978" stat="none" segmentLabel="true" auxiliary="HIDDEN" tip="TIP" category="CATEGORY" responseVars="RESPONSE" group="GROUP">
+                <SegmentLabelAttrs size="8pt" weight="bold"/>
+            </BarChartParm>
+            <XAxisOpts name="categoryAxis" display="NONE" gridDisplay="off">
+                <DiscreteOpts sortOrder="data"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+            </XAxisOpts>
+            <YAxisOpts display="TICKVALUES" gridDisplay="off" reverse="true">
+                <DiscreteOpts tickValueFitPolicy="staggertruncatedrop" sortOrder="data" tickValueAppearance="auto"/>
+                <LinearOpts>
+                    <TickValueFormatOpts extractScale="true"/>
+                </LinearOpts>
+                <TickValueAttrs size="8pt" weight="bold"/>
+            </YAxisOpts>
+        </LayoutPrototypeOverlay2D>
+    </LayoutDataMatrix>
+    <LayoutGlobalLegend legendTitlePosition="top" allowCollapsed="false" visible="off">
+        <AutoLegend>
+            <GraphNames>
+                <Value>BarChart</Value>
+            </GraphNames>
+        </AutoLegend>
+    </LayoutGlobalLegend>
+    <Animation keyFrameSortOrder="ascending_unformatted" keyFrame="KEY_FRAME"/>
+    <OverviewAxis maxPlotSize="60px" minPlotSize="35px" visible="off" axis="categoryAxis"/>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd2634" name="ve2635" data="dd2632" applyDynamicBrushes="yes" sourceInteractionVariables="bi2636">
+			<Columns>
+				<Column variable="bi2636"/>
+				<Column variable="bi2638"/>
+			</Columns>
+		</Table>
+		<Graph graphType="wordCloud" supplementalVisuals="ve11000" resultDefinitions="dd10999" name="ve10996" data="dd10997" label="Word cloud - sentiment 1" applyDynamicBrushes="yes" sourceInteractionVariables="bi11015">
+			<EditorProperties>
+				<Property key="isAutoLabel">true</Property>
+			</EditorProperties>
+<![CDATA[<StatGraph border="false" opaque="false" includeMissingDiscrete="true" selectionMode="multiple" missingValueDisplay="autolabel">
+    <PadAttrs top="0px" bottom="0px" left="0px" right="0px"/>
+    <Meta>
+        <DynVars>
+            <DynVar name="WORD" description="WORD_VAR" required="true" assignedType="character" type="character">
+                <DefaultValues>
+                    <Value>dd10999.bi11015</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="SIZE" description="SIZE_VAR" required="true" assignedType="numeric" type="numeric">
+                <DefaultValues>
+                    <Value>dd10999.bi11017</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="COLOR" description="COLOR_VAR" required="false" type="numeric"/>
+            <DynVar name="TIP" description="TIP_VAR" required="false" assignedType="numeric" type="any" multiplesAllowed="true">
+                <DefaultValues>
+                    <Value>dd10999.bi11015</Value>
+                    <Value>dd10999.bi11017</Value>
+                </DefaultValues>
+            </DynVar>
+            <DynVar name="HIDDEN" description="HIDDEN_VAR" required="false" type="character" multiplesAllowed="true"/>
+        </DynVars>
+    </Meta>
+    <LayoutRegion>
+        <WordCloud name="WordCloud" tipListPolicy="replace" _stmt="wordCloud" arrangement="cloud" fontSizeFactor="6" maxTerms="0" tip="TIP" size="SIZE" colorResponse="COLOR" category="WORD" colorModel="TwoColorAltRamp"/>
+    </LayoutRegion>
+    <LayoutGlobalLegend legendTitlePosition="top" allowCollapsed="false" visible="off">
+        <SizeLegend opaque="false" extractScale="true" valueFormat="data" title_type="KEYWORD" title="AUTO">
+            <GraphNames>
+                <Value>WordCloud</Value>
+            </GraphNames>
+        </SizeLegend>
+        <ContinuousLegend opaque="false" valueStyle="inflections" displayMissing="automatic" extractScale="true" valueFormat="data" title_type="KEYWORD" title="AUTO">
+            <GraphNames>
+                <Value>WordCloud</Value>
+            </GraphNames>
+        </ContinuousLegend>
+    </LayoutGlobalLegend>
+</StatGraph>]]>
+		</Graph>
+		<Table columnSizing="autoFill" resultDefinitions="dd10999" name="ve11000" data="dd10997" applyDynamicBrushes="yes" sourceInteractionVariables="bi11015">
+			<Columns>
+				<Column variable="bi11015"/>
+				<Column variable="bi11017"/>
+			</Columns>
+		</Table>
+		<Text name="ve11019" label="Text 3" selectionDisabled="true" applyDynamicBrushes="no">
+			<P><Span class="span1">SAS® Visual Analytics</Span></P>
+		</Text>
+	</VisualElements>
+	<View>
+		<Section name="vi2621" showSelectionControl="false" label="Main Page">
+			<Header>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="horizontal" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+				</MediaContainer>
+			</Header>
+			<Body>
+				<MediaContainer target="mt2">
+					<ResponsiveLayout orientation="vertical" overflow="fit">
+						<Weights mediaTarget="mt5" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt4" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+						<Weights mediaTarget="mt3" unit="percent">
+							<Weight value="100%"/>
+						</Weights>
+					</ResponsiveLayout>
+					<Container ref="ve2619" name="vi2620">
+						<ResponsiveConstraint>
+							<WidthConstraint>
+								<Width mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="shrinkable"/>
+							</WidthConstraint>
+							<HeightConstraint>
+								<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="shrinkable"/>
+							</HeightConstraint>
+						</ResponsiveConstraint>
+						<ResponsiveLayout orientation="vertical" overflow="fit">
+							<Weights mediaTarget="mt5" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+							<Weights mediaTarget="mt4" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+							<Weights mediaTarget="mt3" unit="percent">
+								<Weight value="100%"/>
+							</Weights>
+						</ResponsiveLayout>
+						<Container ref="ve2607" name="vi2608">
+							<ResponsiveConstraint zIndex="2">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="30%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="25%" flexibility="shrinkable"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2620" offset="10%"/>
+								<HorizontalConstraint anchor="vi2620" offset="36.5%"/>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Container ref="ve2535" name="vi2536">
+								<ResponsiveConstraint zIndex="1">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="30%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="90%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi2608" offset="10%"/>
+									<HorizontalConstraint anchor="vi2608" offset="35%"/>
+								</ResponsiveConstraint>
+								<ResponsiveLayout orientation="vertical" overflow="fit">
+									<Weights mediaTarget="mt5" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt4" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt3" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+								</ResponsiveLayout>
+								<Visual ref="ve2510" name="vi2511">
+									<ResponsiveConstraint zIndex="3">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="70%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2536" offset="23%"/>
+										<HorizontalConstraint anchor="vi2536" offset="15%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2528" name="vi2529">
+									<ResponsiveConstraint zIndex="5">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="33%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="30%" flexibility="flexible"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2536" offset="30%"/>
+										<HorizontalConstraint anchor="vi2536" offset="33.3%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2474" name="vi2475">
+									<ResponsiveConstraint zIndex="1">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="80%" flexibility="flexible"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2536" offset="0%"/>
+										<HorizontalConstraint anchor="vi2536" offset="0%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2495" name="vi2496">
+									<ResponsiveConstraint zIndex="8">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="fixed"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2536" offset="80%"/>
+										<HorizontalConstraint anchor="vi2536" offset="0%"/>
+									</ResponsiveConstraint>
+								</Visual>
+							</Container>
+							<Container ref="ve2570" name="vi2571">
+								<ResponsiveConstraint zIndex="3">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="30%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="90%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi2608" offset="10%"/>
+									<HorizontalConstraint anchor="vi2608" offset="0%"/>
+								</ResponsiveConstraint>
+								<ResponsiveLayout orientation="vertical" overflow="fit">
+									<Weights mediaTarget="mt5" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt4" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt3" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+								</ResponsiveLayout>
+								<Visual ref="ve2545" name="vi2546">
+									<ResponsiveConstraint zIndex="3">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="70%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2571" offset="23%"/>
+										<HorizontalConstraint anchor="vi2571" offset="15%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2563" name="vi2564">
+									<ResponsiveConstraint zIndex="5">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="33%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="25%" flexibility="flexible"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2571" offset="30%"/>
+										<HorizontalConstraint anchor="vi2571" offset="33.3%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2463" name="vi2464">
+									<ResponsiveConstraint zIndex="1">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="80%" flexibility="flexible"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2571" offset="0%"/>
+										<HorizontalConstraint anchor="vi2571" offset="0%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2500" name="vi2501">
+									<ResponsiveConstraint zIndex="8">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2571" offset="80%"/>
+										<HorizontalConstraint anchor="vi2571" offset="0%"/>
+									</ResponsiveConstraint>
+								</Visual>
+							</Container>
+							<Container ref="ve2605" name="vi2606">
+								<ResponsiveConstraint zIndex="2">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="30%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="90%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi2608" offset="10%"/>
+									<HorizontalConstraint anchor="vi2608" offset="70%"/>
+								</ResponsiveConstraint>
+								<ResponsiveLayout orientation="vertical" overflow="fit">
+									<Weights mediaTarget="mt5" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt4" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt3" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+								</ResponsiveLayout>
+								<Visual ref="ve2580" name="vi2581">
+									<ResponsiveConstraint zIndex="3">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="70%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2606" offset="23%"/>
+										<HorizontalConstraint anchor="vi2606" offset="15%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2603" name="vi2604">
+									<ResponsiveConstraint zIndex="5">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="33%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="30%" flexibility="flexible"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2606" offset="30%"/>
+										<HorizontalConstraint anchor="vi2606" offset="33.3%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2485" name="vi2486">
+									<ResponsiveConstraint zIndex="1">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="80%" flexibility="flexible"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2606" offset="0%"/>
+										<HorizontalConstraint anchor="vi2606" offset="0%"/>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2490" name="vi2491">
+									<ResponsiveConstraint zIndex="8">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="fixed"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi2606" offset="80%"/>
+										<HorizontalConstraint anchor="vi2606" offset="0%"/>
+									</ResponsiveConstraint>
+								</Visual>
+							</Container>
+							<Visual ref="ve8743" name="vi8742">
+								<ResponsiveConstraint zIndex="4">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="60%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi2608" offset="0%"/>
+									<HorizontalConstraint anchor="vi2608" offset="20%"/>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+						<Container ref="ve2615" name="vi2616">
+							<ResponsiveConstraint zIndex="3">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="30%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="30%" flexibility="shrinkable"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2620" offset="67%"/>
+								<HorizontalConstraint anchor="vi2620" offset="36.5%"/>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Container ref="ve2629" name="vi2628">
+								<ResponsiveConstraint zIndex="1">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="80%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi2616" offset="5%"/>
+									<HorizontalConstraint anchor="vi2616" offset="0%"/>
+								</ResponsiveConstraint>
+								<ResponsiveLayout orientation="horizontal" overflow="stack">
+									<Weights mediaTarget="mt5" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt4" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt3" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+								</ResponsiveLayout>
+								<Visual ref="ve2631" name="vi2630">
+									<ResponsiveConstraint>
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="ignore" flexibility="flexible"/>
+										</HeightConstraint>
+									</ResponsiveConstraint>
+								</Visual>
+								<Visual ref="ve2948" name="vi2949">
+									<ResponsiveConstraint>
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="ignore" flexibility="flexible"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="ignore" flexibility="flexible"/>
+										</HeightConstraint>
+									</ResponsiveConstraint>
+								</Visual>
+							</Container>
+							<Visual ref="ve8121" name="vi8122">
+								<ResponsiveConstraint zIndex="5">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi2616" offset="0%"/>
+									<HorizontalConstraint anchor="vi2616" offset="0%"/>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+						<Container ref="ve2617" name="vi2618">
+							<ResponsiveConstraint zIndex="4">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="7%" flexibility="shrinkable"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2620" offset="0%"/>
+								<HorizontalConstraint anchor="vi2620" offset="0%"/>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve4365" name="vi4366">
+								<ResponsiveConstraint zIndex="1">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="18%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="80%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi2618" offset="10%"/>
+									<HorizontalConstraint anchor="vi2618" offset="80%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve11019" name="vi11018">
+								<ResponsiveConstraint zIndex="2">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="40%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi2618" offset="10%"/>
+									<HorizontalConstraint anchor="vi2618" offset="5.5%"/>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+						<Visual ref="ve2623" name="vi2622">
+							<ResponsiveConstraint zIndex="1">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2620" offset="0%"/>
+								<HorizontalConstraint anchor="vi2620" offset="0%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Visual ref="ve3029" name="vi3030">
+							<ResponsiveConstraint zIndex="5">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="40%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2620" offset="0%"/>
+								<HorizontalConstraint anchor="vi2620" offset="30%"/>
+							</ResponsiveConstraint>
+						</Visual>
+						<Container ref="ve3095" name="vi3096">
+							<ResponsiveConstraint zIndex="6">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="28%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="90%" flexibility="shrinkable"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2620" offset="10%"/>
+								<HorizontalConstraint anchor="vi2620" offset="5%"/>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve3043" name="vi3044">
+								<ResponsiveConstraint zIndex="1">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="28%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi3096" offset="45%"/>
+									<HorizontalConstraint anchor="vi3096" offset="0%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Visual ref="ve3055" name="vi3056">
+								<ResponsiveConstraint zIndex="2">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="20%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi3096" offset="74%"/>
+									<HorizontalConstraint anchor="vi3096" offset="0%"/>
+								</ResponsiveConstraint>
+							</Visual>
+							<Container ref="ve5906" name="vi5905">
+								<ResponsiveConstraint zIndex="3">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="20%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi3096" offset="2%"/>
+									<HorizontalConstraint anchor="vi3096" offset="0%"/>
+								</ResponsiveConstraint>
+								<ResponsiveLayout orientation="vertical" overflow="fit">
+									<Weights mediaTarget="mt5" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt4" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt3" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+								</ResponsiveLayout>
+								<Container ref="ve5908" name="vi5907">
+									<ResponsiveConstraint zIndex="1">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="33.3%" flexibility="shrinkable"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi5905" offset="0%"/>
+										<HorizontalConstraint anchor="vi5905" offset="0%"/>
+									</ResponsiveConstraint>
+									<ResponsiveLayout orientation="vertical" overflow="fit">
+										<Weights mediaTarget="mt5" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt4" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt3" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+									</ResponsiveLayout>
+									<Visual ref="ve5912" name="vi5913">
+										<ResponsiveConstraint zIndex="1">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="fixed"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5907" offset="90%"/>
+											<HorizontalConstraint anchor="vi5907" offset="0%"/>
+										</ResponsiveConstraint>
+									</Visual>
+									<Visual ref="ve3114" name="vi3113">
+										<ResponsiveConstraint zIndex="2">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="85%" flexibility="flexible"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5907" offset="0%"/>
+											<HorizontalConstraint anchor="vi5907" offset="0%"/>
+										</ResponsiveConstraint>
+									</Visual>
+								</Container>
+								<Container ref="ve5919" name="vi5920">
+									<ResponsiveConstraint zIndex="2">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="33.3%" flexibility="shrinkable"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi5905" offset="0%"/>
+										<HorizontalConstraint anchor="vi5905" offset="33.3%"/>
+									</ResponsiveConstraint>
+									<ResponsiveLayout orientation="vertical" overflow="fit">
+										<Weights mediaTarget="mt5" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt4" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt3" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+									</ResponsiveLayout>
+									<Container ref="ve3200" name="vi3199">
+										<ResponsiveConstraint zIndex="2">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5920" offset="0%"/>
+											<HorizontalConstraint anchor="vi5920" offset="0%"/>
+										</ResponsiveConstraint>
+										<ResponsiveLayout orientation="vertical" overflow="fit">
+											<Weights mediaTarget="mt5" unit="percent">
+												<Weight value="100%"/>
+											</Weights>
+											<Weights mediaTarget="mt4" unit="percent">
+												<Weight value="100%"/>
+											</Weights>
+											<Weights mediaTarget="mt3" unit="percent">
+												<Weight value="100%"/>
+											</Weights>
+										</ResponsiveLayout>
+										<Visual ref="ve3217" name="vi3218">
+											<ResponsiveConstraint zIndex="1">
+												<WidthConstraint>
+													<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="15%" flexibility="shrinkable"/>
+												</WidthConstraint>
+												<HeightConstraint>
+													<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="20%" flexibility="shrinkable"/>
+												</HeightConstraint>
+												<VerticalConstraint anchor="vi3199" offset="28%"/>
+												<HorizontalConstraint anchor="vi3199" offset="78%"/>
+											</ResponsiveConstraint>
+										</Visual>
+										<Visual ref="ve3208" name="vi3209">
+											<ResponsiveConstraint zIndex="2">
+												<WidthConstraint>
+													<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="50%" flexibility="flexible"/>
+												</WidthConstraint>
+												<HeightConstraint>
+													<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="80%" flexibility="flexible"/>
+												</HeightConstraint>
+												<VerticalConstraint anchor="vi3199" offset="8%"/>
+												<HorizontalConstraint anchor="vi3199" offset="30%"/>
+											</ResponsiveConstraint>
+										</Visual>
+										<Visual ref="ve3225" name="vi3226">
+											<ResponsiveConstraint zIndex="3">
+												<WidthConstraint>
+													<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+												</WidthConstraint>
+												<HeightConstraint>
+													<Height mediaTarget="mt3" preferredSizeBehavior="honor" flexibility="fixed"/>
+												</HeightConstraint>
+												<VerticalConstraint anchor="vi3199" offset="90%"/>
+												<HorizontalConstraint anchor="vi3199" offset="0%"/>
+											</ResponsiveConstraint>
+										</Visual>
+										<Visual ref="ve4388" name="vi4389">
+											<ResponsiveConstraint zIndex="4">
+												<WidthConstraint>
+													<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="33%" flexibility="shrinkable"/>
+												</WidthConstraint>
+												<HeightConstraint>
+													<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="27%" flexibility="shrinkable"/>
+												</HeightConstraint>
+												<VerticalConstraint anchor="vi3199" offset="30%"/>
+												<HorizontalConstraint anchor="vi3199" offset="0%"/>
+											</ResponsiveConstraint>
+										</Visual>
+									</Container>
+								</Container>
+								<Container ref="ve5926" name="vi5927">
+									<ResponsiveConstraint zIndex="3">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="33.3%" flexibility="shrinkable"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi5905" offset="0%"/>
+										<HorizontalConstraint anchor="vi5905" offset="66.6%"/>
+									</ResponsiveConstraint>
+									<ResponsiveLayout orientation="vertical" overflow="fit">
+										<Weights mediaTarget="mt5" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt4" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt3" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+									</ResponsiveLayout>
+									<Visual ref="ve5924" name="vi5925">
+										<ResponsiveConstraint zIndex="1">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="fixed"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5927" offset="90%"/>
+											<HorizontalConstraint anchor="vi5927" offset="0%"/>
+										</ResponsiveConstraint>
+									</Visual>
+									<Visual ref="ve3174" name="vi3175">
+										<ResponsiveConstraint zIndex="2">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="85%" flexibility="flexible"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5927" offset="0%"/>
+											<HorizontalConstraint anchor="vi5927" offset="0%"/>
+										</ResponsiveConstraint>
+									</Visual>
+								</Container>
+							</Container>
+							<Container ref="ve6351" name="vi6350">
+								<ResponsiveConstraint zIndex="4">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="19%" flexibility="shrinkable"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi3096" offset="24%"/>
+									<HorizontalConstraint anchor="vi3096" offset="0%"/>
+								</ResponsiveConstraint>
+								<ResponsiveLayout orientation="vertical" overflow="fit">
+									<Weights mediaTarget="mt5" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt4" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+									<Weights mediaTarget="mt3" unit="percent">
+										<Weight value="100%"/>
+									</Weights>
+								</ResponsiveLayout>
+								<Container ref="ve5940" name="vi5941">
+									<ResponsiveConstraint zIndex="1">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="50%" flexibility="shrinkable"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi6350" offset="0%"/>
+										<HorizontalConstraint anchor="vi6350" offset="50%"/>
+									</ResponsiveConstraint>
+									<ResponsiveLayout orientation="vertical" overflow="fit">
+										<Weights mediaTarget="mt5" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt4" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt3" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+									</ResponsiveLayout>
+									<Visual ref="ve5938" name="vi5939">
+										<ResponsiveConstraint zIndex="1">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="fixed"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5941" offset="90%"/>
+											<HorizontalConstraint anchor="vi5941" offset="0%"/>
+										</ResponsiveConstraint>
+									</Visual>
+									<Visual ref="ve3160" name="vi3161">
+										<ResponsiveConstraint zIndex="2">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="85%" flexibility="flexible"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5941" offset="0%"/>
+											<HorizontalConstraint anchor="vi5941" offset="0%"/>
+										</ResponsiveConstraint>
+									</Visual>
+								</Container>
+								<Container ref="ve5933" name="vi5934">
+									<ResponsiveConstraint zIndex="2">
+										<WidthConstraint>
+											<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="50%" flexibility="shrinkable"/>
+										</WidthConstraint>
+										<HeightConstraint>
+											<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="100%" flexibility="shrinkable"/>
+										</HeightConstraint>
+										<VerticalConstraint anchor="vi6350" offset="0%"/>
+										<HorizontalConstraint anchor="vi6350" offset="0%"/>
+									</ResponsiveConstraint>
+									<ResponsiveLayout orientation="vertical" overflow="fit">
+										<Weights mediaTarget="mt5" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt4" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+										<Weights mediaTarget="mt3" unit="percent">
+											<Weight value="100%"/>
+										</Weights>
+									</ResponsiveLayout>
+									<Visual ref="ve5931" name="vi5932">
+										<ResponsiveConstraint zIndex="1">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="10%" flexibility="fixed"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5934" offset="90%"/>
+											<HorizontalConstraint anchor="vi5934" offset="0%"/>
+										</ResponsiveConstraint>
+									</Visual>
+									<Visual ref="ve3146" name="vi3147">
+										<ResponsiveConstraint zIndex="2">
+											<WidthConstraint>
+												<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+											</WidthConstraint>
+											<HeightConstraint>
+												<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="85%" flexibility="flexible"/>
+											</HeightConstraint>
+											<VerticalConstraint anchor="vi5934" offset="0%"/>
+											<HorizontalConstraint anchor="vi5934" offset="0%"/>
+										</ResponsiveConstraint>
+									</Visual>
+								</Container>
+							</Container>
+						</Container>
+						<Container ref="ve10987" name="vi10986">
+							<ResponsiveConstraint zIndex="7">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="honor" value="33.3%" flexibility="shrinkable"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="honor" value="90%" flexibility="shrinkable"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2620" offset="10%"/>
+								<HorizontalConstraint anchor="vi2620" offset="66.6%"/>
+							</ResponsiveConstraint>
+							<ResponsiveLayout orientation="vertical" overflow="fit">
+								<Weights mediaTarget="mt5" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt4" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+								<Weights mediaTarget="mt3" unit="percent">
+									<Weight value="100%"/>
+								</Weights>
+							</ResponsiveLayout>
+							<Visual ref="ve9999" name="vi9998">
+								<ResponsiveConstraint zIndex="1">
+									<WidthConstraint>
+										<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+									</WidthConstraint>
+									<HeightConstraint>
+										<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="100%" flexibility="flexible"/>
+									</HeightConstraint>
+									<VerticalConstraint anchor="vi10986" offset="0%"/>
+									<HorizontalConstraint anchor="vi10986" offset="0%"/>
+								</ResponsiveConstraint>
+							</Visual>
+						</Container>
+						<Visual ref="ve10996" name="vi10995">
+							<ResponsiveConstraint zIndex="8">
+								<WidthConstraint>
+									<Width mediaTarget="mt3" preferredSizeBehavior="ignore" value="29.95%" flexibility="flexible"/>
+								</WidthConstraint>
+								<HeightConstraint>
+									<Height mediaTarget="mt3" preferredSizeBehavior="ignore" value="29.99%" flexibility="flexible"/>
+								</HeightConstraint>
+								<VerticalConstraint anchor="vi2620" offset="36%"/>
+								<HorizontalConstraint anchor="vi2620" offset="36.51%"/>
+							</ResponsiveConstraint>
+						</Visual>
+					</Container>
+				</MediaContainer>
+			</Body>
+		</Section>
+	</View>
+	<Interactions>
+		<Interaction name="ia4329" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve2463" variable="bi11289"/>
+		</Interaction>
+		<Interaction name="ia4330" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve2474" variable="bi11290"/>
+		</Interaction>
+		<Interaction name="ia4331" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve2485" variable="bi11291"/>
+		</Interaction>
+		<Interaction name="ia4335" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve2528" variable="bi11292"/>
+		</Interaction>
+		<Interaction name="ia4337" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve2603" variable="bi11293"/>
+		</Interaction>
+		<Interaction name="ia4342" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve2948" variable="bi11294"/>
+		</Interaction>
+		<Interaction name="ia4344" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve3114" variable="bi11295"/>
+		</Interaction>
+		<Interaction name="ia4345" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve3146" variable="bi11296"/>
+		</Interaction>
+		<Interaction name="ia4346" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve3160" variable="bi11297"/>
+		</Interaction>
+		<Interaction name="ia4347" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve3174" variable="bi11298"/>
+		</Interaction>
+		<Interaction name="ia4348" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve3208" variable="bi11299"/>
+		</Interaction>
+		<Interaction name="ia4341" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve3055" variable="bi11300"/>
+		</Interaction>
+		<Interaction name="ia4343" type="filter" derived="false">
+			<InteractionElementReference purpose="source" ref="ve3029" variable="bi3025"/>
+			<InteractionElementReference purpose="target" ref="ve2631" variable="bi11301"/>
+		</Interaction>
+	</Interactions>
+	<Conditions>
+		<Condition scope="local" name="cd2955">
+			<ConditionVariables>
+				<ConditionVariable variable="bi1" type="numeric"/>
+			</ConditionVariables>
+			<If name="cc2954" class="If">
+				<Expression>between(${bi1},28,1000)</Expression>
+			</If>
+		</Condition>
+		<Condition scope="local" name="cd2789">
+			<ConditionVariables>
+				<ConditionVariable variable="bi1" type="numeric"/>
+			</ConditionVariables>
+			<If name="cc2788" class="If">
+				<Expression>gt(${bi1},3)</Expression>
+			</If>
+		</Condition>
+		<Condition scope="local" name="cd11002">
+			<ConditionVariables>
+				<ConditionVariable variable="bi1" type="numeric"/>
+			</ConditionVariables>
+			<If name="cc11001" class="If">
+				<Expression>between(${bi1},28,40)</Expression>
+			</If>
+		</Condition>
+		<Condition scope="local" name="cd11004">
+			<ConditionVariables>
+				<ConditionVariable variable="bi1" type="numeric"/>
+			</ConditionVariables>
+			<If name="cc11003" class="If">
+				<Expression>between(${bi1},1,27)</Expression>
+			</If>
+		</Condition>
+		<Condition scope="local" name="cd11006">
+			<ConditionVariables>
+				<ConditionVariable variable="bi1" type="numeric"/>
+			</ConditionVariables>
+			<If name="cc11005" class="If">
+				<Expression>between(${bi1},28,40)</Expression>
+			</If>
+		</Condition>
+		<Condition scope="local" name="cd11008">
+			<ConditionVariables>
+				<ConditionVariable variable="bi1" type="numeric"/>
+			</ConditionVariables>
+			<If name="cc11007" class="If">
+				<Expression>between(${bi1},1,27)</Expression>
+			</If>
+		</Condition>
+		<Range scope="local" name="rg8123">
+			<DiscreteAttrMap>
+				<Category categoryColor="#00A14B">نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق</Category>
+				<Category categoryColor="#FFDE17">نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة</Category>
+				<Category categoryColor="#C42C2C">نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة</Category>
+			</DiscreteAttrMap>
+		</Range>
+		<Range scope="local" name="rg8124">
+			<DiscreteAttrMap>
+				<Category categoryColor="#00A14B">نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق</Category>
+				<Category categoryColor="#FFDE17">نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة</Category>
+				<Category categoryColor="#C42C2C">نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة</Category>
+			</DiscreteAttrMap>
+		</Range>
+		<Range scope="local" name="rg8125">
+			<DiscreteAttrMap>
+				<Category categoryColor="#00A14B">نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق</Category>
+				<Category categoryColor="#FFDE17">نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة</Category>
+				<Category categoryColor="#C42C2C">نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة</Category>
+			</DiscreteAttrMap>
+		</Range>
+	</Conditions>
+	<MediaSchemes>
+		<MediaScheme name="ms1">
+			<BaseStylesheetResource file="basems1.css" theme="dark2025"/>
+			<StylesheetFile file="ms1.css"/>
+		</MediaScheme>
+	</MediaSchemes>
+	<MediaTargets>
+		<MediaTarget windowSize="default" scheme="ms1" name="mt2"/>
+		<MediaTarget windowSize="small" scheme="ms1" name="mt3"/>
+		<MediaTarget windowSize="medium" scheme="ms1" name="mt4"/>
+		<MediaTarget windowSize="large" scheme="ms1" name="mt5"/>
+	</MediaTargets>
+	<Properties>
+		<Property key="displayDataSource">ds688</Property>
+		<Property key="ReportPackagesServiceVersion">Viya4 2025.08</Property>
+		<Property key="ReportDataServiceVersion">Viya4 2025.08</Property>
+	</Properties>
+	<Groupings>
+		<Grouping outputType="string" name="gr731">
+			<GroupingVariables>
+				<GroupingVariable variable="var730" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;خدمة  التحقيق ومتابعة الأجانب&apos;</ValueExpression>
+				<TestExpression>in(${var730,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة (خدمة  التحقيق ومتابعة الأجانب)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق (خدمة  التحقيق ومتابعة الأجانب)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة (خدمة  التحقيق ومتابعة الأجانب)&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;خدمة تنظيم العمل&apos;</ValueExpression>
+				<TestExpression>in(${var730,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق (خدمة تنظيم العمل)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة (خدمة  تنظيم العمل )&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة (خدمة  تنظيم العمل)&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;خدمة تصاريح الإقامة&apos;</ValueExpression>
+				<TestExpression>in(${var730,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة(خدمة تصاريح الإقامة)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق(خدمة تصاريح الإقامة)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة (خدمة تصاريح الإقامة)&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos;Other&apos;</ValueExpression>
+			</Other>
+		</Grouping>
+		<Grouping outputType="string" name="gr1309">
+			<GroupingVariables>
+				<GroupingVariable variable="var1308" type="string"/>
+			</GroupingVariables>
+			<Group>
+				<ValueExpression>&apos;خدمة  التحقيق ومتابعة الأجانب&apos;</ValueExpression>
+				<TestExpression>in(${var1308,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة (خدمة  التحقيق ومتابعة الأجانب)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق (خدمة  التحقيق ومتابعة الأجانب)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة (خدمة  التحقيق ومتابعة الأجانب)&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;خدمة تصاريح الإقامة&apos;</ValueExpression>
+				<TestExpression>in(${var1308,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة(خدمة تصاريح الإقامة)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق(خدمة تصاريح الإقامة)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة (خدمة تصاريح الإقامة)&apos;)</TestExpression>
+			</Group>
+			<Group>
+				<ValueExpression>&apos;خدمة تنظيم العمل&apos;</ValueExpression>
+				<TestExpression>in(${var1308,binned},&apos;نسبة المتعاملين الذين تم خدمتهم  لأقل من 10 دقائق (خدمة تنظيم العمل)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  من 10 دقائق إلى 30 دقيقة (خدمة  تنظيم العمل)&apos;,&apos;نسبة المتعاملين الذين تم خدمتهم  أكثر من 30 دقيقة (خدمة  تنظيم العمل )&apos;)</TestExpression>
+			</Group>
+			<Other>
+				<ValueExpression>&apos;Other&apos;</ValueExpression>
+			</Other>
+		</Grouping>
+	</Groupings>
+	<ExportProperties>
+		<Export destination="pdf">
+			<Property key="showCoverPage" value="true"></Property>
+			<Property key="showPageNumbers" value="true"></Property>
+			<Property key="paperType" value="A4"></Property>
+			<Property key="showPrintedTableOfContents" value="true"></Property>
+			<Property key="fitOption" value="expandClippedContentInAppendix"></Property>
+		</Export>
+	</ExportProperties>
+	<Localization currentLocale="en_US">
+		<Locale locale="en_US">
+			<LocString target="vi2621" attribute="label" value="Main Page"/>
+			<LocString target="ve2619" attribute="label" value="Main Container (1) (1) (1)"/>
+			<LocString target="ve2607" attribute="label" value="Zone Middle Top"/>
+			<LocString target="ve2607" attribute="Title Paragraph 1 Span 1.*" value="Smart Gate Processing Time "/>
+			<LocString target="ve2463" attribute="label" value="Pie - L"/>
+			<LocString target="ve2474" attribute="label" value="Pie - M"/>
+			<LocString target="ve2485" attribute="label" value="Pie - R"/>
+			<LocString target="ve2490" attribute="label" value="Text R"/>
+			<LocString target="ve2490" attribute="P 1 Span 1.*" value="Terminal 1"/>
+			<LocString target="ve2495" attribute="label" value="Text M"/>
+			<LocString target="ve2495" attribute="P 1 Span 1.*" value="Terminal 2"/>
+			<LocString target="ve2535" attribute="label" value="pie val middle"/>
+			<LocString target="ve2510" attribute="label" value="Text 1 (1) (1) (1) (2) (1) (3)"/>
+			<LocString target="ve2510" attribute="P 1 Span 1.*" value="Average Time (s)"/>
+			<LocString target="ve2528" attribute="label" value="Key value - القيمة المستهدفة 1"/>
+			<LocString target="ve2570" attribute="label" value="pie val left"/>
+			<LocString target="ve2545" attribute="label" value="Text 1 (1) (1) (1) (2) (1) (2) (1)"/>
+			<LocString target="ve2545" attribute="P 1 Span 1.*" value="Average TIme (s)"/>
+			<LocString target="ve2563" attribute="label" value="Key value - القيمة المستهدفة 2"/>
+			<LocString target="ve2605" attribute="label" value="pie val right"/>
+			<LocString target="ve2580" attribute="label" value="Text 1 (1) (1) (1) (2) (1) (1) (1)"/>
+			<LocString target="ve2580" attribute="P 1 Span 1.*" value="Average Time (s) "/>
+			<LocString target="ve2603" attribute="label" value="Key value - القيمة المستهدفة 3"/>
+			<LocString target="ve2615" attribute="label" value="Zone Middle Bottom"/>
+			<LocString target="ve2617" attribute="label" value="Banner (1)"/>
+			<LocString target="ve2623" attribute="label" value="Image 1"/>
+			<LocString target="ve2629" attribute="label" value="Stacking container 1"/>
+			<LocString target="ve2948" attribute="label" value="Seaports Sector"/>
+			<LocString target="ve3029" attribute="label" value="Drop-down list - الفترة 1"/>
+			<LocString target="ve3095" attribute="label" value="Zone Left"/>
+			<LocString target="ve3095" attribute="Title Paragraph 1 Span 1.*" value=" Service Quality Monitoring"/>
+			<LocString target="ve3043" attribute="label" value="Total Forgery &amp; Fraud Incidents (1)"/>
+			<LocString target="ve3043" attribute="Title Paragraph 1 Span 1.*" value="Incidents"/>
+			<LocString target="ve3114" attribute="label" value="Smiley Face"/>
+			<LocString target="ve3146" attribute="label" value="Gadget Left"/>
+			<LocString target="ve3160" attribute="label" value="Gadget RIght"/>
+			<LocString target="ve3174" attribute="label" value="Pie Gauge"/>
+			<LocString target="ve3200" attribute="label" value="Sneakers"/>
+			<LocString target="ve3208" attribute="label" value="Key value - القيمة الفعلية (1) 5"/>
+			<LocString target="ve3217" attribute="label" value="Image 2 (1) (1)"/>
+			<LocString target="ve3225" attribute="label" value="Text 2 (1)"/>
+			<LocString target="ve3225" attribute="P 1 Span 1.*" value="Service Excellence Score"/>
+			<LocString target="ve4365" attribute="label" value="Image 3 (1)"/>
+			<LocString target="ve4388" attribute="label" value="Image 2 (2) (1) (2)"/>
+			<LocString target="ve5906" attribute="label" value="Zone Left _1"/>
+			<LocString target="ve5908" attribute="label" value="Precision container 5"/>
+			<LocString target="ve5919" attribute="label" value="Precision container 6"/>
+			<LocString target="ve5926" attribute="label" value="Precision container 7"/>
+			<LocString target="ve5924" attribute="label" value="Text 1 (1) (3) (1) (1)"/>
+			<LocString target="ve5924" attribute="P 1 Span 1.*" value="Customer Satisfaction (%)"/>
+			<LocString target="ve5933" attribute="label" value="Precision container 8"/>
+			<LocString target="ve5940" attribute="label" value="Precision container 9"/>
+			<LocString target="ve6351" attribute="label" value="Zone Left _2"/>
+			<LocString target="ve2500" attribute="label" value="Text L"/>
+			<LocString target="ve2500" attribute="P 1 Span 1.*" value="Terminal 3"/>
+			<LocString target="ve8121" attribute="label" value="Text 2 (2) (1)"/>
+			<LocString target="ve8121" attribute="P 1 Span 1.*" value="Case Response Monitoring"/>
+			<LocString target="ve8743" attribute="label" value="Image 2"/>
+			<LocString target="ve3055" attribute="label" value="Number of Violators (1)"/>
+			<LocString target="ve3055" attribute="Title Paragraph 1 Span 1.*" value="Service Requests Completed "/>
+			<LocString target="ve5912" attribute="label" value="Text 1 (1) (3)"/>
+			<LocString target="ve5912" attribute="P 1 Span 1.*" value="Employee Happiness Score"/>
+			<LocString target="ve5931" attribute="label" value="Text 1 (1) (3) (2)"/>
+			<LocString target="ve5931" attribute="P 1 Span 1.*" value="Terminal Efficiency Score (%)"/>
+			<LocString target="ve5938" attribute="label" value="Text 1 (1) (3) (2) (1)"/>
+			<LocString target="ve5938" attribute="P 1 Span 1.*" value="Smart Gate Uptime (%)"/>
+			<LocString target="ve9999" attribute="label" value="Data-driven content - Sector 1"/>
+			<LocString target="ve10987" attribute="label" value="RIGHT SIDE"/>
+			<LocString target="ve10987" attribute="Title Paragraph 1 Span 1.*" value="Service Centers Map"/>
+			<LocString target="ve2631" attribute="label" value="Airports Sector"/>
+			<LocString target="ve10996" attribute="label" value="Word cloud - sentiment 1"/>
+			<LocString target="ve11019" attribute="label" value="Text 3"/>
+			<LocString target="ve11019" attribute="P 1 Span 1.*" value="SAS® Visual Analytics"/>
+			<LocString target="bi690" attribute="label" value="Period"/>
+			<LocString target="bi693" attribute="label" value="القيمة الفعلية"/>
+			<LocString target="bi694" attribute="label" value="Target Value"/>
+			<LocString target="bi695" attribute="label" value="KPI"/>
+			<LocString target="bi767" attribute="label" value="Standard Procedure "/>
+			<LocString target="bi768" attribute="label" value="Department"/>
+			<LocString target="bi769" attribute="label" value="Sector"/>
+			<LocString target="bi1533" attribute="label" value="Department - KPI"/>
+			<LocString target="bi2211" attribute="label" value="Actual Value (1)"/>
+			<LocString target="bi11011" attribute="label" value=""/>
+			<LocString target="bi11012" attribute="label" value=""/>
+		</Locale>
+		<Locale locale="en">
+			<LocString target="vi2621" attribute="label" value="نظرة عامة على مؤشرات الأداء"/>
+			<LocString target="ve2619" attribute="label" value="Main Container (1) (1) (1)"/>
+			<LocString target="ve2607" attribute="label" value="Zone Middle Top"/>
+			<LocString target="ve2607" attribute="Title Paragraph 1 Span 1.*" value="تعزيز جودة حياة المعنيين "/>
+			<LocString target="ve2463" attribute="label" value="Pie - L"/>
+			<LocString target="ve2474" attribute="label" value="Pie - M"/>
+			<LocString target="ve2485" attribute="label" value="Pie - R"/>
+			<LocString target="ve2490" attribute="label" value="Text R"/>
+			<LocString target="ve2490" attribute="P 1 Span 1.*" value="خدمة تنظيم العمل"/>
+			<LocString target="ve2495" attribute="label" value="Text M"/>
+			<LocString target="ve2495" attribute="P 1 Span 1.*" value="خدمة تصاريح الإقامة"/>
+			<LocString target="ve2535" attribute="label" value="pie val middle"/>
+			<LocString target="ve2510" attribute="label" value="Text 1 (1) (1) (1) (2) (1) (3)"/>
+			<LocString target="ve2510" attribute="P 1 Span 1.*" value="الوقت الازم"/>
+			<LocString target="ve2528" attribute="label" value="Key value - القيمة المستهدفة 1"/>
+			<LocString target="ve2570" attribute="label" value="pie val left"/>
+			<LocString target="ve2545" attribute="label" value="Text 1 (1) (1) (1) (2) (1) (2) (1)"/>
+			<LocString target="ve2545" attribute="P 1 Span 1.*" value="الوقت الازم"/>
+			<LocString target="ve2563" attribute="label" value="Key value - القيمة المستهدفة 2"/>
+			<LocString target="ve2605" attribute="label" value="pie val right"/>
+			<LocString target="ve2580" attribute="label" value="Text 1 (1) (1) (1) (2) (1) (1) (1)"/>
+			<LocString target="ve2580" attribute="P 1 Span 1.*" value="الوقت الازم"/>
+			<LocString target="ve2603" attribute="label" value="Key value - القيمة المستهدفة 3"/>
+			<LocString target="ve2615" attribute="label" value="Zone Middle Bottom"/>
+			<LocString target="ve2617" attribute="label" value="Banner (1)"/>
+			<LocString target="ve2623" attribute="label" value="Image 1"/>
+			<LocString target="ve2629" attribute="label" value="Stacking container 1"/>
+			<LocString target="ve2631" attribute="label" value="قطاع المنافذ الجوية"/>
+			<LocString target="ve2948" attribute="label" value="قطاع المنافذ البحرية"/>
+			<LocString target="ve3029" attribute="label" value="Drop-down list - الفترة 1"/>
+			<LocString target="ve3095" attribute="label" value="Zone Left"/>
+			<LocString target="ve3095" attribute="Title Paragraph 1 Span 1.*" value="ادارة مراقبة أمن المنافذ ومراكز تقديم الخدمة"/>
+			<LocString target="ve3043" attribute="label" value="عدد ضبطيات التزوير  والانتحال (1)"/>
+			<LocString target="ve3043" attribute="Title Paragraph 1 Span 1.*" value="عدد ضبطيات التزوير  والانتحال"/>
+			<LocString target="ve3114" attribute="label" value="Smiley Face"/>
+			<LocString target="ve3146" attribute="label" value="Gadget Left"/>
+			<LocString target="ve3160" attribute="label" value="Gadget RIght"/>
+			<LocString target="ve3174" attribute="label" value="Pie Gauge"/>
+			<LocString target="ve3200" attribute="label" value="Sneakers"/>
+			<LocString target="ve3208" attribute="label" value="Key value - القيمة الفعلية (1) 5"/>
+			<LocString target="ve3217" attribute="label" value="Image 2 (1) (1)"/>
+			<LocString target="ve3225" attribute="label" value="Text 2 (1)"/>
+			<LocString target="ve3225" attribute="P 1 Span 1.*" value="عدد المتسللين المضبوطين "/>
+			<LocString target="ve4365" attribute="label" value="Image 3 (1)"/>
+			<LocString target="ve4388" attribute="label" value="Image 2 (2) (1) (2)"/>
+			<LocString target="ve5906" attribute="label" value="Zone Left _1"/>
+			<LocString target="ve5908" attribute="label" value="Precision container 5"/>
+			<LocString target="ve5919" attribute="label" value="Precision container 6"/>
+			<LocString target="ve5926" attribute="label" value="Precision container 7"/>
+			<LocString target="ve5924" attribute="label" value="Text 1 (1) (3) (1) (1)"/>
+			<LocString target="ve5924" attribute="P 1 Span 1.*" value="نسبة الالتزام بزمن الترحيل"/>
+			<LocString target="ve5933" attribute="label" value="Precision container 8"/>
+			<LocString target="ve5940" attribute="label" value="Precision container 9"/>
+			<LocString target="ve6351" attribute="label" value="Zone Left _2"/>
+			<LocString target="ve2500" attribute="label" value="Text L"/>
+			<LocString target="ve2500" attribute="P 1 Span 1.*" value="خدمة التحقيق والمتابعة"/>
+			<LocString target="ve8121" attribute="label" value="Text 2 (2) (1)"/>
+			<LocString target="ve8121" attribute="P 1 Span 1.*" value="سرعة الإستجابة وتسييس الإجراءات"/>
+			<LocString target="ve8743" attribute="label" value="Image 2"/>
+			<LocString target="ve3055" attribute="label" value="عدد المخالفين (1)"/>
+			<LocString target="ve3055" attribute="Title Paragraph 1 Span 1.*" value="عدد المخالفين"/>
+			<LocString target="ve5912" attribute="label" value="Text 1 (1) (3)"/>
+			<LocString target="ve5912" attribute="P 1 Span 1.*" value="نسبة سعادة موظفي مركز الإيواء"/>
+			<LocString target="ve5931" attribute="label" value="Text 1 (1) (3) (2)"/>
+			<LocString target="ve5931" attribute="P 1 Span 1.*" value="نسبة المخالفين المضبوطين من الاجمالي"/>
+			<LocString target="ve5938" attribute="label" value="Text 1 (1) (3) (2) (1)"/>
+			<LocString target="ve5938" attribute="P 1 Span 1.*" value="نسبة المخالفين المبعدين بإدراج بصمة عين "/>
+			<LocString target="bi690" attribute="label" value=""/>
+			<LocString target="bi693" attribute="label" value=""/>
+			<LocString target="bi694" attribute="label" value=""/>
+			<LocString target="bi695" attribute="label" value=""/>
+			<LocString target="bi767" attribute="label" value=""/>
+			<LocString target="bi768" attribute="label" value=""/>
+			<LocString target="bi769" attribute="label" value=""/>
+			<LocString target="bi1533" attribute="label" value="الاداره - المؤشر"/>
+			<LocString target="bi2211" attribute="label" value="القيمة الفعلية (1)"/>
+			<LocString target="ve9999" attribute="label" value="Data-driven content - Sector 1"/>
+			<LocString target="bi11011" attribute="label" value=""/>
+			<LocString target="bi11012" attribute="label" value=""/>
+			<LocString target="ve10987" attribute="Title Paragraph 1 Span 1.*" value="Service Centers Map"/>
+			<LocString target="ve10987" attribute="label" value="RIGHT SIDE"/>
+			<LocString target="ve10996" attribute="label" value="Word cloud - sentiment 1"/>
+			<LocString target="ve11019" attribute="P 1 Span 1.*" value="SAS® Visual Analytics"/>
+			<LocString target="ve11019" attribute="label" value="Text 3"/>
+		</Locale>
+	</Localization>
+	<ViewerCapabilities viewerCustomizationThreshold="3"/>
+	<History>
+	<Versions>
+		<Version key="4.55.0" lastDate="2026-02-07T00:00:00Z"/>
+		<Version key="4.57.0" lastDate="2025-11-11T00:00:00Z"/>
+	</Versions>
+	<Conversions>
+		<Conversion startVersion="4.55.0" finalVersion="4.57.0" date="2025-11-11T00:00:00Z"/>
+		<Conversion startVersion="4.57.0" finalVersion="4.55.0" date="2026-02-07T00:00:00Z"/>
+	</Conversions>
+	<Editors>
+		<Editor applicationName="VA">
+			<Revision editorVersion="2025.08" lastDate="2026-02-07T13:20:51.938Z"/>
+			<Revision editorVersion="2025.10" lastDate="2025-12-13T18:26:56.058Z"/>
+			<Revision editorVersion="2020" lastDate="2025-12-13T17:37:14.064Z"/>
+		</Editor>
+	</Editors>
+</History>
+	<SASReportState date="2026-02-07T11:13:30Z">
+		<VisualElements>
+			<PromptState element="ve3029">
+				<Selections>
+					<Selection resultDefinition="dd3028">eq(${bi3025,binned},274)</Selection>
+				</Selections>
+			</PromptState>
+		</VisualElements>
+		<View/>
+	</SASReportState>
+</SASReport>
